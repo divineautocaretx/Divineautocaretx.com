@@ -1,0 +1,46 @@
+import { cp, mkdir, readFile, rm, writeFile, access } from 'node:fs/promises';
+import { resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const output = resolve(root, 'dist');
+const pages = [
+  'Home', 'book', 'pricing', 'contact', 'reviews', 'review', 'portal',
+  'service-areas', 'area', 'services-exterior-detailing',
+  'services-full-detail', 'services-ceramic-coating', 'services-coating-maintenance',
+];
+const files = [
+  ...pages.map(name => `${name}.dc.html`), 'SiteNav.dc.html', 'SiteFooter.dc.html',
+  'support.js', 'areas-data.js', 'favicon.svg',
+];
+
+await rm(output, { recursive: true, force: true });
+await mkdir(output, { recursive: true });
+for (const file of files) await cp(resolve(root, file), resolve(output, file));
+await cp(resolve(root, 'vendor'), resolve(output, 'vendor'), { recursive: true });
+await cp(resolve(root, 'Home.dc.html'), resolve(output, 'index.html'));
+
+// Fail the deployment if a page points at a missing local resource or component.
+for (const file of files.filter(file => file.endsWith('.html'))) {
+  const html = await readFile(resolve(output, file), 'utf8');
+  for (const [, value] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+    if (/^(?:https?:|tel:|mailto:|#|data:)/.test(value) || value.includes('{{')) continue;
+    const path = value.split(/[?#]/)[0];
+    await access(resolve(output, path === '/' ? 'index.html' : path.replace(/^\//, '')));
+  }
+  for (const [, name] of html.matchAll(/<dc-import\s+name="([^"]+)"/g)) {
+    await access(resolve(output, `${name}.dc.html`));
+  }
+  if (/Photo slot:|Request received\.|onSubmit=/.test(html)) {
+    throw new Error(`Unconnected prototype content in ${file}`);
+  }
+}
+
+const { allAreas } = await import('../areas-data.js');
+const base = 'https://divineautocaretx.com';
+const urls = [base + '/', ...pages.filter(name => name !== 'Home' && name !== 'area').map(name => `${base}/${name}.dc.html`),
+  ...allAreas().map(area => `${base}/area.dc.html?area=${encodeURIComponent(area.slug)}`)];
+await writeFile(resolve(output, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map(url => `  <url><loc>${url.replaceAll('&', '&amp;')}</loc></url>`).join('\n') + '\n</urlset>\n');
+await writeFile(resolve(output, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /SiteNav.dc.html\nDisallow: /SiteFooter.dc.html\nSitemap: ${base}/sitemap.xml\n`);
+await writeFile(resolve(output, '404.html'), `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found | Divine AutoCare</title><link rel="icon" href="/favicon.svg"><style>body{margin:0;background:#0a0a0b;color:#f4f5f6;font-family:Arial,sans-serif;min-height:100vh;display:grid;place-items:center}main{max-width:36rem;padding:2rem}a{color:#fff}h1{font-size:3rem}p{line-height:1.7}</style></head><body><main><p>DIVINE AUTOCARE</p><h1>Page not found.</h1><p>Return to our <a href="/">homepage</a> to explore detailing and ceramic coating, or <a href="tel:2817457621">call 281-745-7621</a> to book.</p></main></body></html>`);
+console.log(`Built ${pages.length} pages, shared components, local runtime, and ${urls.length} sitemap URLs into dist/.`);

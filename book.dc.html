@@ -1,8 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<title>Book Now — Mobile Detailing at Your Driveway | Divine AutoCare</title>
+<meta name="description" content="Book Divine AutoCare — mobile detailing, ceramic coating, or a coating consultation at your driveway or office in Greater Houston. Or call 281-745-7621.">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script src="./support.js"></script>
 </head>
 <body>
@@ -35,7 +38,7 @@
         <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
       </div>
       <h1 style="margin:22px 0 0; font-size:clamp(32px,4.6vw,56px); font-weight:600; letter-spacing:0.06em; line-height:1.08; color:#F4F5F6; text-transform:uppercase;">{{ heroTitle }}</h1>
-      <p style="margin:20px 0 0; max-width:56ch; font-size:15px; font-weight:300; line-height:1.75;">Tell us about the vehicle and your window. We confirm by phone, then arrive at your driveway or office. Prefer to talk? Call <a href="tel:2817457621" style="color:#F4F5F6; text-decoration:underline; text-underline-offset:3px;">281-745-7621</a>.</p>
+      <p style="margin:20px 0 0; max-width:56ch; font-size:15px; font-weight:300; line-height:1.75;">Choose a service below, then call to arrange a visit to your driveway or office: <a href="tel:2817457621" style="color:#F4F5F6; text-decoration:underline; text-underline-offset:3px;">281-745-7621</a>.</p>
     </div>
   </section>
 
@@ -47,61 +50,13 @@
     </div>
   </section>
 
-  <section data-screen-label="Booking form" style="padding:0 clamp(20px,5vw,64px) clamp(56px,7vw,88px);">
-    <div style="max-width:860px; margin:0 auto;">
-      <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
-        <form onSubmit="{{ onSubmit }}" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:20px;">
-          <div style="display:flex; flex-direction:column; gap:9px;">
-            <label for="bk-name" style="font-size:10px; font-weight:600; letter-spacing:0.26em; color:#A7ABB2;">FULL NAME</label>
-            <input id="bk-name" name="name" type="text" required autocomplete="name" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:14.5px; font-weight:300; padding:15px 16px; border-radius:0; outline:none; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;">
-          </div>
-          <div style="display:flex; flex-direction:column; gap:9px;">
-            <label for="bk-phone" style="font-size:10px; font-weight:600; letter-spacing:0.26em; color:#A7ABB2;">PHONE</label>
-            <input id="bk-phone" name="phone" type="tel" required autocomplete="tel" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:14.5px; font-weight:300; padding:15px 16px; border-radius:0; outline:none; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;">
-          </div>
-          <div style="display:flex; flex-direction:column; gap:9px;">
-            <label for="bk-vehicle" style="font-size:10px; font-weight:600; letter-spacing:0.26em; color:#A7ABB2;">VEHICLE — YEAR / MAKE / MODEL</label>
-            <input id="bk-vehicle" name="vehicle" type="text" required placeholder="2023 Ford F-150" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:14.5px; font-weight:300; padding:15px 16px; border-radius:0; outline:none; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;">
-          </div>
-          <div style="display:flex; flex-direction:column; gap:9px;">
-            <label for="bk-zip" style="font-size:10px; font-weight:600; letter-spacing:0.26em; color:#A7ABB2;">AREA OR ZIP CODE</label>
-            <input id="bk-zip" name="zip" type="text" required placeholder="Riverstone, Sugar Land" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:14.5px; font-weight:300; padding:15px 16px; border-radius:0; outline:none; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;">
-          </div>
-          <div style="display:flex; flex-direction:column; gap:9px;">
-            <label for="bk-package" style="font-size:10px; font-weight:600; letter-spacing:0.26em; color:#A7ABB2;">PACKAGE</label>
-            <div style="position:relative;">
-              <select id="bk-package" name="package" required value="{{ pkg }}" onChange="{{ onPkgChange }}" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:14.5px; font-weight:300; padding:15px 42px 15px 16px; border-radius:0; outline:none; appearance:none; -webkit-appearance:none; cursor:pointer; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;">
-                <option value="" disabled>Select one</option>
-                <option value="wcs">Premium Wash, Clay &amp; Seal — from $145</option>
-                <option value="standard">Standard Full Detail — from $305</option>
-                <option value="luxury">Luxury Full Detail — from $415</option>
-                <option value="coating2">2-Year Ceramic Coating — from $350</option>
-                <option value="coating8">Lifetime (8-Year) Coating — from $1,200</option>
-                <option value="consult">Coating Consultation</option>
-                <option value="maintenance">Maintenance Route (coated vehicles)</option>
-              </select>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#A7ABB2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="position:absolute; right:16px; top:50%; transform:translateY(-50%); pointer-events:none;"><path d="m6 9 6 6 6-6"></path></svg>
-            </div>
-          </div>
-          <div style="display:flex; flex-direction:column; gap:9px;">
-            <label for="bk-date" style="font-size:10px; font-weight:600; letter-spacing:0.26em; color:#A7ABB2;">PREFERRED DATE</label>
-            <input id="bk-date" name="date" type="date" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:14.5px; font-weight:300; padding:14px 16px; border-radius:0; outline:none; transition:border-color 0.2s ease; color-scheme:dark;" style-focus="border-color:#C8102E;">
-          </div>
-          <div style="grid-column:1 / -1; display:flex; flex-direction:column; gap:9px;">
-            <label for="bk-notes" style="font-size:10px; font-weight:600; letter-spacing:0.26em; color:#A7ABB2;">NOTES — CONDITION, PET HAIR, GATE CODES (OPTIONAL)</label>
-            <textarea id="bk-notes" name="notes" rows="3" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:14.5px; font-weight:300; line-height:1.7; padding:15px 16px; border-radius:0; outline:none; resize:vertical; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;"></textarea>
-          </div>
-          <button type="submit" style="grid-column:1 / -1; width:100%; background:#C8102E; color:#F4F5F6; border:none; cursor:pointer; font-family:'Montserrat',sans-serif; font-size:11.5px; font-weight:600; letter-spacing:0.3em; padding:19px; margin-top:4px; transition:background 0.25s ease, transform 0.25s ease;" style-hover="background:#D51431; transform:translateY(-2px);">REQUEST MY APPOINTMENT</button>
-          <p style="grid-column:1 / -1; margin:2px 0 0; text-align:center; font-size:11.5px; font-weight:400; letter-spacing:0.05em; color:#6E737B;">Final pricing confirmed on-site. Prefer to talk? Call 281-745-7621 — never a dead end.</p>
-        </form>
-      </sc-if>
-      <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
-        <div style="border:1px solid rgba(200,16,46,0.55); background:#0C0D10; padding:clamp(40px,5vw,64px) clamp(24px,4vw,48px); display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center;">
-          <span style="display:block; width:34px; height:1px; background:#C8102E;"></span>
-          <h2 style="margin:0; font-size:clamp(20px,2.6vw,28px); font-weight:600; letter-spacing:0.12em; color:#F4F5F6; text-transform:uppercase;">Request received.</h2>
-          <p style="margin:0; max-width:44ch; font-size:14.5px; font-weight:300; line-height:1.75;">We'll call to confirm your window shortly. Need us sooner? Call <a href="tel:2817457621" style="color:#F4F5F6; text-decoration:underline; text-underline-offset:3px;">281-745-7621</a>.</p>
-        </div>
-      </sc-if>
+  <section data-screen-label="Phone booking" style="padding:0 clamp(20px,5vw,64px) clamp(56px,7vw,88px);">
+    <div style="max-width:860px; margin:0 auto; padding:clamp(28px,5vw,56px); border:1px solid rgba(200,16,46,0.55); background:#121316; text-align:center;">
+      <h2 style="margin:0; font-size:clamp(24px,4vw,38px); color:#F4F5F6;">Let's find your appointment.</h2>
+      <p style="margin:20px auto; max-width:52ch; line-height:1.8;">Call with your vehicle's year, make and model, your service area, and preferred date. We'll discuss your selected service and confirm availability and pricing with you.</p>
+      <p style="margin:20px auto; color:#F4F5F6; font-weight:500;">{{ selectedService }}</p>
+      <a href="tel:2817457621" style="display:inline-block; padding:18px 26px; background:#C8102E; color:#F4F5F6; font-size:14px; font-weight:600; text-decoration:none;">CALL 281-745-7621 TO BOOK</a>
+      <p style="margin:20px 0 0; font-size:13px; line-height:1.7;">Appointments are arranged by phone. Choosing a service here does not reserve a time.</p>
     </div>
   </section>
 
@@ -109,9 +64,9 @@
     <div style="max-width:860px; margin:0 auto; background:#0C0D10; border:1px solid rgba(244,245,246,0.09); padding:clamp(24px,3vw,36px); display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;">
       <div>
         <span style="font-size:10px; font-weight:600; letter-spacing:0.32em; color:#7A7F87;">MAINTENANCE ROUTE CLIENTS</span>
-        <p style="margin:10px 0 0; font-size:14px; font-weight:300; line-height:1.7; max-width:52ch;">On the route already? Manage your standing schedule in the member portal.</p>
+        <p style="margin:10px 0 0; font-size:14px; font-weight:300; line-height:1.7; max-width:52ch;">On the route already? Call us to update your standing schedule.</p>
       </div>
-      <a href="portal.dc.html" style="display:inline-block; border:1px solid rgba(244,245,246,0.24); color:#F4F5F6; font-size:11px; font-weight:600; letter-spacing:0.22em; padding:14px 26px; text-decoration:none; transition:border-color 0.25s ease;" style-hover="border-color:#C8102E; color:#F4F5F6;">MEMBER PORTAL</a>
+      <a href="portal.dc.html" style="display:inline-block; border:1px solid rgba(244,245,246,0.24); color:#F4F5F6; font-size:11px; font-weight:600; letter-spacing:0.22em; padding:14px 26px; text-decoration:none; transition:border-color 0.25s ease;" style-hover="border-color:#C8102E; color:#F4F5F6;">MEMBER SUPPORT</a>
     </div>
   </section>
 </main>
@@ -120,7 +75,7 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{}">
 class Component extends DCLogic {
-  state = { intent: null, pkg: '', submitted: false };
+  state = { intent: null, pkg: '' };
 
   componentDidMount() {
     const q = new URLSearchParams(window.location.search).get('intent');
@@ -140,16 +95,13 @@ class Component extends DCLogic {
     return {
       heroTitle: (i && titles[i]) || 'Book your appointment.',
       pkg: this.state.pkg,
-      onPkgChange: (e) => this.setState({ pkg: e.target.value }),
+      selectedService: i === 'exterior' ? 'Selected: Exterior Detail' : i === 'full-detail' ? 'Selected: Full Detail' : i === 'coating' ? 'Selected: Coating Consultation' : 'Not sure which service? We can help you choose.',
       pickExterior: () => this.setState({ intent: 'exterior', pkg: 'wcs' }),
       pickFullDetail: () => this.setState({ intent: 'full-detail', pkg: 'standard' }),
       pickCoating: () => this.setState({ intent: 'coating', pkg: 'consult' }),
       exteriorBg: i === 'exterior' ? on : off, exteriorBorder: i === 'exterior' ? onB : offB,
       fullDetailBg: i === 'full-detail' ? on : off, fullDetailBorder: i === 'full-detail' ? onB : offB,
       coatingBg: i === 'coating' ? on : off, coatingBorder: i === 'coating' ? onB : offB,
-      submitted: this.state.submitted,
-      notSubmitted: !this.state.submitted,
-      onSubmit: (e) => { e.preventDefault(); this.setState({ submitted: true }); window.scrollTo({ top: 0, behavior: 'smooth' }); },
     };
   }
 }

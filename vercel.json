@@ -1,0 +1,80 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/book",
+      "destination": "/book.dc.html"
+    },
+    {
+      "source": "/pricing",
+      "destination": "/pricing.dc.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.dc.html"
+    },
+    {
+      "source": "/reviews",
+      "destination": "/reviews.dc.html"
+    },
+    {
+      "source": "/review",
+      "destination": "/review.dc.html"
+    },
+    {
+      "source": "/portal",
+      "destination": "/portal.dc.html"
+    },
+    {
+      "source": "/service-areas",
+      "destination": "/service-areas.dc.html"
+    },
+    {
+      "source": "/area",
+      "destination": "/area.dc.html"
+    },
+    {
+      "source": "/services-exterior-detailing",
+      "destination": "/services-exterior-detailing.dc.html"
+    },
+    {
+      "source": "/services-full-detail",
+      "destination": "/services-full-detail.dc.html"
+    },
+    {
+      "source": "/services-ceramic-coating",
+      "destination": "/services-ceramic-coating.dc.html"
+    },
+    {
+      "source": "/services-coating-maintenance",
+      "destination": "/services-coating-maintenance.dc.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/Home.dc.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}
