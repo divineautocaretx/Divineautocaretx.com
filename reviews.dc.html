@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Reviews | Divine AutoCare</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="What Greater Houston says about Divine AutoCare's mobile detailing and ceramic coating. Read our reviews on Google.">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #0A0A0B; color: #A7ABB2; font-family: 'Montserrat', 'Helvetica Neue', sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
+    * { box-sizing: border-box; }
+    a { color: #F4F5F6; } a:hover { color: #C8102E; }
+    ::selection { background: rgba(200,16,46,0.35); color: #F4F5F6; }
+    :focus-visible { outline: 2px solid #C8102E; outline-offset: 2px; }
+  </style>
+</helmet>
+
+<dc-import name="SiteNav" active="reviews" hint-size="100%,68px"></dc-import>
+
+<main>
+  <section data-screen-label="Reviews Hero" style="padding:150px clamp(20px,5vw,64px) clamp(40px,5vw,56px);">
+    <div style="max-width:1180px; margin:0 auto;">
+      <div style="display:flex; align-items:center; gap:14px;">
+        <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+        <span style="font-size:10.5px; font-weight:600; letter-spacing:0.4em; color:#A7ABB2;">REVIEWS</span>
+      </div>
+      <h1 style="margin:24px 0 0; font-size:clamp(34px,5.4vw,72px); font-weight:600; letter-spacing:0.05em; line-height:1.06; color:#F4F5F6; text-transform:uppercase;">The work speaks.<br>So do our clients.</h1>
+    </div>
+  </section>
+
+  <section data-screen-label="Reviews body" style="padding:0 clamp(20px,5vw,64px) clamp(56px,7vw,88px);">
+    <div style="max-width:1180px; margin:0 auto; background:#121316; border:1px solid rgba(244,245,246,0.09); padding:clamp(40px,6vw,72px); text-align:center; display:flex; flex-direction:column; align-items:center;">
+      <span style="display:block; width:34px; height:1px; background:#C8102E;"></span>
+      <h2 style="margin:20px 0 0; font-size:clamp(20px,2.6vw,28px); font-weight:600; letter-spacing:0.1em; color:#F4F5F6; text-transform:uppercase;">Reviews are rolling in.</h2>
+      <p style="margin:16px auto 0; max-width:52ch; font-size:14.5px; font-weight:300; line-height:1.8;">This page will carry our verified client reviews as they're imported. Until then, read ours directly on Google — every review is from a real vehicle we've serviced.</p>
+      <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin-top:28px;">
+        <a href="https://www.google.com/maps/search/Divine+AutoCare+Rosenberg+TX" target="_blank" rel="noopener" style="display:inline-block; background:#C8102E; color:#F4F5F6; font-size:11px; font-weight:600; letter-spacing:0.24em; padding:15px 28px; text-decoration:none; transition:background 0.25s ease;" style-hover="background:#D51431; color:#F4F5F6;">READ OURS ON GOOGLE</a>
+        <a href="review.dc.html" style="display:inline-block; border:1px solid rgba(244,245,246,0.24); color:#F4F5F6; font-size:11px; font-weight:600; letter-spacing:0.24em; padding:14px 28px; text-decoration:none; transition:border-color 0.25s ease;" style-hover="border-color:#C8102E; color:#F4F5F6;">LEAVE A REVIEW</a>
+      </div>
+      <p style="margin:28px 0 0; font-size:11px; font-weight:400; letter-spacing:0.08em; color:#565B63;">No fabricated testimonials, ever. Real reviews only.</p>
+    </div>
+  </section>
+
+  <section data-screen-label="Reviews CTA" style="border-top:1px solid rgba(244,245,246,0.06); padding:clamp(48px,6vw,72px) clamp(20px,5vw,64px);">
+    <div style="max-width:1180px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;">
+      <h2 style="margin:0; font-size:clamp(22px,2.8vw,32px); font-weight:600; letter-spacing:0.08em; color:#F4F5F6; text-transform:uppercase;">See the work for yourself.</h2>
+      <div style="display:flex; gap:16px; flex-wrap:wrap;">
+        <a href="book.dc.html" style="display:inline-block; background:#C8102E; color:#F4F5F6; font-size:11.5px; font-weight:600; letter-spacing:0.26em; padding:17px 32px; text-decoration:none; transition:background 0.25s ease;" style-hover="background:#D51431; color:#F4F5F6;">BOOK NOW</a>
+        <a href="tel:2817457621" style="display:inline-block; border:1px solid rgba(244,245,246,0.28); color:#F4F5F6; font-size:11.5px; font-weight:600; letter-spacing:0.22em; padding:16px 28px; text-decoration:none; transition:border-color 0.25s ease;" style-hover="border-color:#C8102E; color:#F4F5F6;">CALL 281-745-7621</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dc-import name="SiteFooter" hint-size="100%,360px"></dc-import>
+</x-dc>
+</body>
+</html>

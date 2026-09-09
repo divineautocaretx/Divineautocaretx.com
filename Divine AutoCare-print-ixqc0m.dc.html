@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style data-omelette-print-defaults>
+@media print {
+  @page { margin: 0.5in; }
+  h1, h2, h3, h4, h5, h6 { break-after: avoid; }
+  figure, table, pre, blockquote, img, svg, tr, [class~="card" i] { break-inside: avoid; }
+  img, svg { max-width: 100%; }
+  p { orphans: 3; widows: 3; }
+}
+</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Divine AutoCare — Private Automotive Concierge · Houston</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Divine AutoCare is Houston's private automotive concierge. Complete stewardship of extraordinary vehicles — maintenance, transport, and logistics executed without your involvement. Membership by application.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0B'/%3E%3Crect x='12' y='16' width='4' height='32' fill='%23C8102E'/%3E%3Ctext x='26' y='45' font-family='Montserrat,Helvetica,sans-serif' font-size='34' font-weight='600' fill='%23F4F5F6'%3ED%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #0A0A0B; color: #A7ABB2; font-family: 'Montserrat', 'Helvetica Neue', sans-serif; -webkit-font-smoothing: antialiased; }
+    * { box-sizing: border-box; }
+    a { color: #F4F5F6; text-decoration: none; }
+    a:hover { color: #C8102E; }
+    ::selection { background: rgba(200,16,46,0.35); color: #F4F5F6; }
+    :focus-visible { outline: 2px solid #C8102E; outline-offset: 2px; }
+    input::placeholder, textarea::placeholder { color: #565B63; opacity: 1; }
+    select option { background: #121316; color: #F4F5F6; }
+    @keyframes dvHeroIn { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: translateY(0); } }
+    .dv-faq { border-bottom: 1px solid rgba(244,245,246,0.09); }
+    .dv-faq summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 26px 4px; color: #F4F5F6; font-size: clamp(15px,1.7vw,18px); font-weight: 500; letter-spacing: 0.03em; transition: color 0.2s ease; }
+    .dv-faq summary::-webkit-details-marker { display: none; }
+    .dv-faq summary:hover { color: #C8102E; }
+    .dv-faq summary .dv-faq-icon { flex: none; transition: transform 0.3s ease, stroke 0.2s ease; stroke: #A7ABB2; }
+    .dv-faq[open] summary .dv-faq-icon { transform: rotate(45deg); stroke: #C8102E; }
+    .dv-faq .dv-faq-a { overflow: hidden; max-height: 0; opacity: 0; transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.4s ease; }
+    .dv-faq[open] .dv-faq-a { max-height: 400px; opacity: 1; padding: 0 4px 28px; }
+    .dv-desktop { display: flex; }
+    .dv-burger { display: none; }
+    .dv-sticky { display: none; }
+    @media (max-width: 880px) {
+      .dv-desktop { display: none; }
+      .dv-burger { display: flex; }
+      .dv-sticky { display: block; }
+    }
+  </style>
+</helmet>
+
+<header style="position:fixed; top:0; left:0; right:0; z-index:90; display:flex; align-items:center; justify-content:space-between; gap:24px; height:72px; padding:0 clamp(20px,4vw,48px); background:rgba(10,10,11,0.82); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid rgba(244,245,246,0.07);">
+  <a href="#top" style="display:flex; align-items:center; gap:12px; color:#F4F5F6;">
+    <span style="display:block; width:2px; height:16px; background:#C8102E;"></span>
+    <span style="font-size:13.5px; font-weight:600; letter-spacing:0.34em;">DIVINE AUTOCARE</span>
+  </a>
+  <nav class="dv-desktop" style="align-items:center; gap:clamp(24px,3vw,44px);">
+    <a href="#method" style="font-size:11.5px; font-weight:500; letter-spacing:0.24em; color:#A7ABB2; padding-bottom:3px; border-bottom:1px solid transparent;" style-hover="color:#F4F5F6; border-bottom-color:#C8102E;">METHOD</a>
+    <a href="#memberships" style="font-size:11.5px; font-weight:500; letter-spacing:0.24em; color:#A7ABB2; padding-bottom:3px; border-bottom:1px solid transparent;" style-hover="color:#F4F5F6; border-bottom-color:#C8102E;">MEMBERSHIPS</a>
+    <a href="#inquire" style="font-size:11.5px; font-weight:500; letter-spacing:0.24em; color:#A7ABB2; padding-bottom:3px; border-bottom:1px solid transparent;" style-hover="color:#F4F5F6; border-bottom-color:#C8102E;">INQUIRE</a>
+    <a href="#inquire" style="display:inline-block; background:#C8102E; color:#F4F5F6; font-size:11px; font-weight:600; letter-spacing:0.26em; padding:14px 26px; transition:transform 0.25s ease, background 0.25s ease;" style-hover="background:#D51431; color:#F4F5F6; transform:translateY(-1px);">REQUEST MEMBERSHIP</a>
+  </nav>
+  <button class="dv-burger" onClick="{{ openMenu }}" aria-label="Open menu" style="flex-direction:column; justify-content:center; align-items:flex-end; gap:6px; width:44px; height:44px; background:transparent; border:none; cursor:pointer; padding:10px;">
+    <span style="display:block; width:22px; height:1.5px; background:#F4F5F6;"></span>
+    <span style="display:block; width:14px; height:1.5px; background:#C8102E;"></span>
+  </button>
+</header>
+
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed; inset:0; z-index:120; background:rgba(10,10,11,0.98); display:flex; flex-direction:column;">
+    <div style="display:flex; align-items:center; justify-content:space-between; height:72px; padding:0 clamp(20px,4vw,48px); border-bottom:1px solid rgba(244,245,246,0.07);">
+      <span style="display:flex; align-items:center; gap:12px; color:#F4F5F6;">
+        <span style="display:block; width:2px; height:16px; background:#C8102E;"></span>
+        <span style="font-size:13.5px; font-weight:600; letter-spacing:0.34em;">DIVINE AUTOCARE</span>
+      </span>
+      <button onClick="{{ closeMenu }}" aria-label="Close menu" style="width:44px; height:44px; background:transparent; border:none; cursor:pointer; color:#F4F5F6; display:flex; align-items:center; justify-content:center;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+      </button>
+    </div>
+    <nav style="flex:1; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:34px; padding:0 clamp(28px,8vw,64px);">
+      <a href="#method" onClick="{{ closeMenu }}" style="font-size:clamp(28px,7vw,40px); font-weight:600; letter-spacing:0.12em; color:#F4F5F6;" style-hover="color:#C8102E;">METHOD</a>
+      <a href="#memberships" onClick="{{ closeMenu }}" style="font-size:clamp(28px,7vw,40px); font-weight:600; letter-spacing:0.12em; color:#F4F5F6;" style-hover="color:#C8102E;">MEMBERSHIPS</a>
+      <a href="#inquire" onClick="{{ closeMenu }}" style="font-size:clamp(28px,7vw,40px); font-weight:600; letter-spacing:0.12em; color:#F4F5F6;" style-hover="color:#C8102E;">INQUIRE</a>
+      <a href="#inquire" onClick="{{ closeMenu }}" style="margin-top:18px; display:inline-block; background:#C8102E; color:#F4F5F6; font-size:11.5px; font-weight:600; letter-spacing:0.28em; padding:18px 34px;" style-hover="background:#D51431; color:#F4F5F6;">REQUEST MEMBERSHIP</a>
+      <span style="margin-top:10px; font-size:10.5px; letter-spacing:0.26em; color:#6E737B;">HOUSTON · BY APPLICATION</span>
+    </nav>
+  </div>
+</sc-if>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section id="top" data-screen-label="Hero" style="position:relative; min-height:100svh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; overflow:hidden; padding:120px clamp(20px,5vw,64px) 96px;">
+    <div style="position:absolute; inset:0; overflow:hidden; background:#0A0A0B;">
+      <div data-parallax="0.14" style="position:absolute; inset:-14% 0;">
+        <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="dv-hero-photo" shape="rect" src="https://d8j0ntlcm91z4.cloudfront.net/user_3D31vyGqZTfX0pQqE7yfnKjzKma/hf_20260713_044545_b2aef71a-a703-4f29-b523-24e8d5d12713.png" placeholder="Drop a cinematic, low-key automotive photograph (dark studio lighting)" hint-size="100%,100%" style="position:absolute; inset:0; opacity:0.85;"></x-import>
+      </div>
+      <div style="position:absolute; inset:0; pointer-events:none; background:radial-gradient(120% 85% at 72% 8%, rgba(94,100,110,0.34), transparent 55%), linear-gradient(104deg, transparent 42%, rgba(190,196,205,0.07) 50%, transparent 58%), radial-gradient(90% 60% at 18% 102%, rgba(200,16,46,0.10), transparent 60%), linear-gradient(180deg, rgba(10,10,11,0.88) 0%, rgba(10,10,11,0.62) 40%, rgba(10,10,11,0.82) 78%, #0A0A0B 100%);"></div>
+    </div>
+    <div style="position:relative; z-index:2; max-width:1080px; display:flex; flex-direction:column; align-items:center;">
+      <div style="display:flex; flex-direction:column; align-items:center; gap:16px; animation:dvHeroIn 1s cubic-bezier(0.22,0.61,0.36,1) both;">
+        <span style="display:block; width:36px; height:1px; background:#C8102E;"></span>
+        <span style="font-size:11px; font-weight:600; letter-spacing:0.44em; color:#A7ABB2;">HOUSTON · PRIVATE AUTOMOTIVE CONCIERGE</span>
+      </div>
+      <h1 style="margin:30px 0 0; font-size:clamp(40px,7.2vw,92px); font-weight:600; letter-spacing:0.05em; line-height:1.06; color:#F4F5F6; text-transform:uppercase; animation:dvHeroIn 1s cubic-bezier(0.22,0.61,0.36,1) 0.15s both;">
+        Your Fleet. Perfected.<br>
+        <span style="color:#C8102E;">Invisible Effort.</span>
+      </h1>
+      <p style="margin:28px 0 0; max-width:640px; font-size:clamp(15px,1.7vw,18px); font-weight:300; line-height:1.75; color:#A7ABB2; animation:dvHeroIn 1s cubic-bezier(0.22,0.61,0.36,1) 0.3s both;">
+        Divine AutoCare is Houston&rsquo;s private automotive concierge. Complete stewardship of extraordinary vehicles — executed entirely without your involvement.
+      </p>
+      <div style="margin-top:44px; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:28px; animation:dvHeroIn 1s cubic-bezier(0.22,0.61,0.36,1) 0.45s both;">
+        <a href="#inquire" style="display:inline-block; background:#C8102E; color:#F4F5F6; font-size:12px; font-weight:600; letter-spacing:0.3em; padding:19px 46px; transition:transform 0.25s ease, background 0.25s ease;" style-hover="background:#D51431; color:#F4F5F6; transform:translateY(-2px);">REQUEST MEMBERSHIP</a>
+        <a href="#method" style="font-size:11.5px; font-weight:500; letter-spacing:0.28em; color:#A7ABB2; padding-bottom:4px; border-bottom:1px solid rgba(244,245,246,0.25);" style-hover="color:#F4F5F6; border-bottom-color:#C8102E;">EXPLORE THE METHOD ↓</a>
+      </div>
+      <p style="margin:52px 0 0; font-size:10.5px; font-weight:500; letter-spacing:0.3em; color:#7A7F87; animation:dvHeroIn 1s cubic-bezier(0.22,0.61,0.36,1) 0.6s both;">SERVING RIVER OAKS · MEMORIAL · TANGLEWOOD · WEST UNIVERSITY · THE WOODLANDS · SUGAR LAND</p>
+    </div>
+  </section>
+
+  <!-- ============ PROBLEM / PROMISE ============ -->
+  <section data-screen-label="Problem and Promise" style="background:#0A0A0B; padding:clamp(88px,11vw,150px) clamp(20px,5vw,64px); border-top:1px solid rgba(244,245,246,0.06);">
+    <div style="max-width:1180px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr)); gap:clamp(56px,7vw,110px);">
+      <div data-reveal>
+        <div style="display:flex; align-items:center; gap:14px;">
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+          <span style="font-size:11px; font-weight:600; letter-spacing:0.42em; color:#A7ABB2;">THE BURDEN</span>
+        </div>
+        <h2 style="margin:20px 0 0; font-size:clamp(24px,3vw,36px); font-weight:600; letter-spacing:0.07em; line-height:1.2; color:#F4F5F6; text-transform:uppercase;">Ownership has a cost besides money.</h2>
+        <div style="margin-top:36px;">
+          <p style="margin:0; font-size:16px; font-weight:300; line-height:1.8;">Service intervals, registrations, inspections, transport. Each one a calendar entry you did not choose.</p>
+          <span style="display:block; height:1px; background:rgba(200,16,46,0.3); margin:26px 0;"></span>
+          <p style="margin:0; font-size:16px; font-weight:300; line-height:1.8;">Every appointment is a phone call, a wait, a follow-up. The dealer&rsquo;s schedule becomes yours.</p>
+          <span style="display:block; height:1px; background:rgba(200,16,46,0.3); margin:26px 0;"></span>
+          <p style="margin:0; font-size:16px; font-weight:300; line-height:1.8;">A collection built to be driven sits idle while logistics take the wheel.</p>
+        </div>
+      </div>
+      <div data-reveal data-reveal-delay="140">
+        <div style="display:flex; align-items:center; gap:14px;">
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+          <span style="font-size:11px; font-weight:600; letter-spacing:0.42em; color:#A7ABB2;">THE PROMISE</span>
+        </div>
+        <h2 style="margin:20px 0 0; font-size:clamp(24px,3vw,36px); font-weight:600; letter-spacing:0.07em; line-height:1.2; color:#F4F5F6; text-transform:uppercase;">Air traffic control for your garage.</h2>
+        <div style="margin-top:36px;">
+          <p style="margin:0; font-size:16px; font-weight:300; line-height:1.8;">Divine AutoCare assumes the entire administrative and logistical weight of ownership.</p>
+          <span style="display:block; height:1px; background:rgba(200,16,46,0.3); margin:26px 0;"></span>
+          <p style="margin:0; font-size:16px; font-weight:300; line-height:1.8;">Scheduling, dispatch, oversight, verification. Executed to standard, confirmed in writing, invisible to you.</p>
+          <span style="display:block; height:1px; background:rgba(200,16,46,0.3); margin:26px 0;"></span>
+          <p style="margin:0; font-size:16px; font-weight:300; line-height:1.8; color:#F4F5F6;">Your only responsibility: <span style="color:#C8102E; font-weight:500;">turn the key.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ THE METHOD ============ -->
+  <section id="method" data-screen-label="The Method" style="background:#0C0D10; padding:clamp(88px,11vw,150px) clamp(20px,5vw,64px); border-top:1px solid rgba(244,245,246,0.06); scroll-margin-top:72px;">
+    <div style="max-width:1180px; margin:0 auto;">
+      <div data-reveal style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+        <div style="display:flex; align-items:center; gap:14px;">
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+          <span style="font-size:11px; font-weight:600; letter-spacing:0.42em; color:#A7ABB2;">THE METHOD</span>
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+        </div>
+        <h2 style="margin:20px 0 0; font-size:clamp(26px,3.4vw,42px); font-weight:600; letter-spacing:0.08em; line-height:1.15; color:#F4F5F6; text-transform:uppercase;">Air traffic control, in three phases.</h2>
+        <p style="margin:22px 0 0; max-width:560px; font-size:16px; font-weight:300; line-height:1.75;">One protocol, applied to every vehicle under management. You see none of it — only the result.</p>
+      </div>
+      <div data-reveal data-reveal-delay="120" style="margin-top:clamp(48px,6vw,72px); display:flex; flex-wrap:wrap; gap:1px; background:rgba(244,245,246,0.1); border:1px solid rgba(244,245,246,0.1);">
+        <div style="flex:1 1 300px; min-width:min(100%,280px); background:#0C0D10; padding:clamp(36px,4vw,54px);">
+          <div style="font-size:56px; font-weight:300; line-height:1; color:rgba(244,245,246,0.12);">01</div>
+          <div style="margin-top:26px; font-size:10.5px; font-weight:600; letter-spacing:0.38em; color:#C8102E;">PHASE I</div>
+          <h3 style="margin:12px 0 0; font-size:19px; font-weight:600; letter-spacing:0.14em; color:#F4F5F6; text-transform:uppercase;">Digital Profile</h3>
+          <p style="margin:18px 0 0; font-size:15px; font-weight:300; line-height:1.8;">A complete audit of the fleet. Factory maintenance intervals mapped to the calendar. A secure smart lockbox installed at the residence for zero-contact handoffs.</p>
+        </div>
+        <div style="flex:1 1 300px; min-width:min(100%,280px); background:#0C0D10; padding:clamp(36px,4vw,54px);">
+          <div style="font-size:56px; font-weight:300; line-height:1; color:rgba(244,245,246,0.12);">02</div>
+          <div style="margin-top:26px; font-size:10.5px; font-weight:600; letter-spacing:0.38em; color:#C8102E;">PHASE II</div>
+          <h3 style="margin:12px 0 0; font-size:19px; font-weight:600; letter-spacing:0.14em; color:#F4F5F6; text-transform:uppercase;">Proactive Dispatch</h3>
+          <p style="margin:18px 0 0; font-size:15px; font-weight:300; line-height:1.8;">Fully insured enclosed transport and vetted premium technicians, dispatched for every item of care before it is due. You never lift a phone.</p>
+        </div>
+        <div style="flex:1 1 300px; min-width:min(100%,280px); background:#0C0D10; padding:clamp(36px,4vw,54px);">
+          <div style="font-size:56px; font-weight:300; line-height:1; color:rgba(244,245,246,0.12);">03</div>
+          <div style="margin-top:26px; font-size:10.5px; font-weight:600; letter-spacing:0.38em; color:#C8102E;">PHASE III</div>
+          <h3 style="margin:12px 0 0; font-size:19px; font-weight:600; letter-spacing:0.14em; color:#F4F5F6; text-transform:uppercase;">The Greenlight</h3>
+          <p style="margin:18px 0 0; font-size:15px; font-weight:300; line-height:1.8;">A weekly digital brief: battery tenders active, maintenance current, every vehicle drive-ready for the weekend.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEXTURE BAND ============ -->
+  <section data-screen-label="Texture Band" style="position:relative; height:clamp(320px,46vh,520px); overflow:hidden; display:flex; align-items:center; justify-content:center;">
+    <div data-parallax="0.18" style="position:absolute; inset:-16% 0;">
+      <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="dv-texture-photo" shape="rect" src="https://d8j0ntlcm91z4.cloudfront.net/user_3D31vyGqZTfX0pQqE7yfnKjzKma/hf_20260713_044547_05f4d4f0-d359-45cc-ba80-d2afa93b5417.png" placeholder="Drop a macro texture — ceramic beading, carbon weave, stitched leather" hint-size="100%,100%" style="position:absolute; inset:0; opacity:0.8;"></x-import>
+    </div>
+    <div style="position:absolute; inset:0; pointer-events:none; background:linear-gradient(180deg, #0C0D10 0%, rgba(10,10,11,0.62) 30%, rgba(10,10,11,0.62) 70%, #0A0A0B 100%);"></div>
+    <div data-reveal style="position:relative; z-index:2; display:flex; flex-direction:column; align-items:center; gap:18px; text-align:center; padding:0 clamp(20px,5vw,64px); pointer-events:none;">
+      <span style="display:block; width:36px; height:1px; background:#C8102E;"></span>
+      <p style="margin:0; font-size:clamp(20px,2.6vw,30px); font-weight:500; letter-spacing:0.16em; color:#F4F5F6; text-transform:uppercase;">Precision is a standard, not a service.</p>
+    </div>
+  </section>
+
+  <!-- ============ MEMBERSHIPS ============ -->
+  <section id="memberships" data-screen-label="Memberships" style="background:#0A0A0B; padding:clamp(88px,11vw,150px) clamp(20px,5vw,64px); scroll-margin-top:72px;">
+    <div style="max-width:1180px; margin:0 auto;">
+      <div data-reveal style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+        <div style="display:flex; align-items:center; gap:14px;">
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+          <span style="font-size:11px; font-weight:600; letter-spacing:0.42em; color:#A7ABB2;">MEMBERSHIPS</span>
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+        </div>
+        <h2 style="margin:20px 0 0; font-size:clamp(26px,3.4vw,42px); font-weight:600; letter-spacing:0.08em; line-height:1.15; color:#F4F5F6; text-transform:uppercase;">Retained. Never booked.</h2>
+        <p style="margin:22px 0 0; max-width:560px; font-size:16px; font-weight:300; line-height:1.75;">No one-off services. Divine AutoCare operates on monthly retainer, accepted by application only.</p>
+      </div>
+
+      <div style="margin-top:clamp(48px,6vw,76px); display:flex; flex-wrap:wrap; justify-content:center; gap:clamp(20px,2.5vw,28px); align-items:stretch;">
+
+        <div data-reveal style="position:relative; flex:1 1 300px; max-width:430px; display:flex; flex-direction:column; background:#121316; border:1px solid rgba(244,245,246,0.09); padding:clamp(34px,3.5vw,46px) clamp(28px,3vw,38px);">
+          <div style="font-size:10.5px; font-weight:600; letter-spacing:0.4em; color:#7A7F87;">TIER I</div>
+          <h3 style="margin:14px 0 0; font-size:20px; font-weight:600; letter-spacing:0.12em; color:#F4F5F6; text-transform:uppercase;">The Aesthetic Retainer</h3>
+          <div style="margin-top:26px; display:flex; align-items:baseline; gap:10px;">
+            <span style="font-size:42px; font-weight:500; color:#F4F5F6; letter-spacing:0.01em;">$295</span>
+            <span style="font-size:11px; font-weight:500; letter-spacing:0.18em; color:#7A7F87;">/ MO · PER VEHICLE</span>
+          </div>
+          <span style="display:block; height:1px; background:rgba(244,245,246,0.09); margin:28px 0;"></span>
+          <div style="display:flex; flex-direction:column; gap:15px;">
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Bi-weekly cosmetic maintenance at the residence</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Strict two-bucket hand wash protocol</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Gloss enhancement and sealant upkeep</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Interior micro-detail, every visit</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Wheel, caliper and trim dressing</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Written condition report after every visit</span></div>
+          </div>
+          <a href="#inquire" style="margin-top:auto; display:block; text-align:center; border:1px solid rgba(244,245,246,0.24); color:#F4F5F6; font-size:11.5px; font-weight:600; letter-spacing:0.3em; padding:16px; margin-top:38px; transition:border-color 0.25s ease, transform 0.25s ease;" style-hover="border-color:#C8102E; color:#F4F5F6; transform:translateY(-2px);">INQUIRE</a>
+        </div>
+
+        <div data-reveal data-reveal-delay="120" style="position:relative; flex:1 1 300px; max-width:430px; display:flex; flex-direction:column; background:#121316; border:1px solid rgba(200,16,46,0.65); padding:clamp(34px,3.5vw,46px) clamp(28px,3vw,38px);">
+          <div style="position:absolute; top:0; left:50%; transform:translate(-50%,-50%); background:#0A0A0B; border:1px solid #C8102E; color:#C8102E; font-size:9.5px; font-weight:600; letter-spacing:0.32em; padding:7px 16px 7px 18px; white-space:nowrap;">MOST SELECTED</div>
+          <div style="font-size:10.5px; font-weight:600; letter-spacing:0.4em; color:#7A7F87;">TIER II</div>
+          <h3 style="margin:14px 0 0; font-size:20px; font-weight:600; letter-spacing:0.12em; color:#F4F5F6; text-transform:uppercase;">The Executive Suite</h3>
+          <div style="margin-top:26px; display:flex; align-items:baseline; gap:10px;">
+            <span style="font-size:42px; font-weight:500; color:#F4F5F6; letter-spacing:0.01em;">$595</span>
+            <span style="font-size:11px; font-weight:500; letter-spacing:0.18em; color:#7A7F87;">/ MO · UP TO 2 VEHICLES</span>
+          </div>
+          <span style="display:block; height:1px; background:rgba(244,245,246,0.09); margin:28px 0;"></span>
+          <div style="display:flex; flex-direction:column; gap:15px;">
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Everything in The Aesthetic Retainer</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Full logistical management — factory maintenance, state registrations, repair oversight</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Zero-contact key handoffs via secure smart lockbox</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Every movement fully insured, door to door</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Battery tender installation and monitoring</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Dedicated membership director</span></div>
+          </div>
+          <a href="#inquire" style="margin-top:auto; display:block; text-align:center; background:#C8102E; color:#F4F5F6; font-size:11.5px; font-weight:600; letter-spacing:0.3em; padding:17px; margin-top:38px; transition:background 0.25s ease, transform 0.25s ease;" style-hover="background:#D51431; color:#F4F5F6; transform:translateY(-2px);">INQUIRE</a>
+        </div>
+
+        <div data-reveal data-reveal-delay="240" style="position:relative; flex:1 1 300px; max-width:430px; display:flex; flex-direction:column; background:#121316; border:1px solid rgba(244,245,246,0.09); padding:clamp(34px,3.5vw,46px) clamp(28px,3vw,38px);">
+          <div style="font-size:10.5px; font-weight:600; letter-spacing:0.4em; color:#7A7F87;">TIER III</div>
+          <h3 style="margin:14px 0 0; font-size:20px; font-weight:600; letter-spacing:0.12em; color:#F4F5F6; text-transform:uppercase;">The Elite Collection</h3>
+          <div style="margin-top:26px; display:flex; align-items:baseline; gap:10px;">
+            <span style="font-size:42px; font-weight:500; color:#F4F5F6; letter-spacing:0.01em;">$1,495</span>
+            <span style="font-size:11px; font-weight:500; letter-spacing:0.18em; color:#7A7F87;">/ MO · UP TO 4 VEHICLES</span>
+          </div>
+          <span style="display:block; height:1px; background:rgba(244,245,246,0.09); margin:28px 0;"></span>
+          <div style="display:flex; flex-direction:column; gap:15px;">
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Everything in The Executive Suite</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Advanced drive-ready preparation</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Track-day logistics and coordination</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Provenance and service-history tracking</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Priority on-call transport dispatch</span></div>
+            <div style="display:flex; gap:12px; align-items:flex-start;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E737B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex:none; margin-top:3px;"><path d="M20 6 9 17l-5-5"></path></svg><span style="font-size:14px; font-weight:300; line-height:1.6;">Pre-purchase inspection coordination</span></div>
+          </div>
+          <a href="#inquire" style="margin-top:auto; display:block; text-align:center; border:1px solid rgba(244,245,246,0.24); color:#F4F5F6; font-size:11.5px; font-weight:600; letter-spacing:0.3em; padding:16px; margin-top:38px; transition:border-color 0.25s ease, transform 0.25s ease;" style-hover="border-color:#C8102E; color:#F4F5F6; transform:translateY(-2px);">INQUIRE</a>
+        </div>
+      </div>
+
+      <p data-reveal style="margin:36px 0 0; text-align:center; font-size:12px; font-weight:400; letter-spacing:0.06em; color:#6E737B;">Retainers are billed per calendar month. Membership is subject to application review and service-zone availability.</p>
+    </div>
+  </section>
+
+  <!-- ============ EXCLUSIVITY / TRUST ============ -->
+  <section data-screen-label="Exclusivity" style="background:#0E0F12; border-top:1px solid rgba(244,245,246,0.06); border-bottom:1px solid rgba(244,245,246,0.06); padding:clamp(80px,10vw,130px) clamp(20px,5vw,64px);">
+    <div style="max-width:1180px; margin:0 auto; display:flex; flex-direction:column; align-items:center;">
+      <div data-reveal style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+        <div style="display:flex; align-items:center; gap:14px;">
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+          <span style="font-size:11px; font-weight:600; letter-spacing:0.42em; color:#A7ABB2;">BY APPLICATION</span>
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+        </div>
+        <h2 style="margin:20px 0 0; font-size:clamp(24px,3vw,36px); font-weight:600; letter-spacing:0.08em; line-height:1.2; color:#F4F5F6; text-transform:uppercase;">Acceptance is not automatic.</h2>
+        <p style="margin:22px 0 0; max-width:640px; font-size:16px; font-weight:300; line-height:1.8;">Memberships are limited within each service zone. Every technician and transporter is vetted, background-checked, and fully insured. Clientele is accepted by application and referral.</p>
+      </div>
+      <div data-reveal data-reveal-delay="120" style="margin-top:clamp(48px,6vw,68px); width:100%; max-width:920px; display:flex; flex-wrap:wrap; justify-content:center; gap:clamp(28px,4vw,40px);">
+        <div style="flex:1 1 160px; min-width:150px; max-width:220px; display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center; color:#A7ABB2;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg>
+          <span style="font-size:10.5px; font-weight:600; letter-spacing:0.3em;">VETTED PERSONNEL</span>
+        </div>
+        <div style="flex:1 1 160px; min-width:150px; max-width:220px; display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center; color:#A7ABB2;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path><path d="M15 18H9"></path><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path><circle cx="17" cy="18" r="2"></circle><circle cx="7" cy="18" r="2"></circle></svg>
+          <span style="font-size:10.5px; font-weight:600; letter-spacing:0.3em;">ENCLOSED TRANSPORT</span>
+        </div>
+        <div style="flex:1 1 160px; min-width:150px; max-width:220px; display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center; color:#A7ABB2;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          <span style="font-size:10.5px; font-weight:600; letter-spacing:0.3em;">SECURE LOCKBOX HANDOFF</span>
+        </div>
+        <div style="flex:1 1 160px; min-width:150px; max-width:220px; display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center; color:#A7ABB2;">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="m9 15 2 2 4-4"></path></svg>
+          <span style="font-size:10.5px; font-weight:600; letter-spacing:0.3em;">FULLY INSURED</span>
+        </div>
+      </div>
+      <div data-reveal data-reveal-delay="200" style="margin-top:clamp(56px,7vw,84px); max-width:680px; display:flex; flex-direction:column; align-items:center; gap:24px; text-align:center;">
+        <p style="margin:0; font-size:clamp(19px,2.3vw,25px); font-weight:300; line-height:1.65; color:#F4F5F6;">&ldquo;The garage disappeared from my calendar. The cars are simply always ready.&rdquo;</p>
+        <div style="display:flex; flex-direction:column; align-items:center; gap:12px;">
+          <span style="display:block; width:24px; height:1px; background:#C8102E;"></span>
+          <span style="font-size:10.5px; font-weight:600; letter-spacing:0.34em; color:#7A7F87;">PRINCIPAL · RIVER OAKS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUE STRIP ============ -->
+  <sc-if value="{{ showMarques }}" hint-placeholder-val="{{ true }}">
+    <section data-screen-label="Marques" style="background:#0A0A0B; padding:clamp(48px,6vw,72px) clamp(20px,5vw,64px);">
+      <div style="max-width:1180px; margin:0 auto; display:flex; flex-direction:column; align-items:center; gap:22px;">
+        <span style="font-size:9.5px; font-weight:600; letter-spacing:0.4em; color:#565B63;">PLATFORMS SERVICED</span>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:baseline; column-gap:clamp(28px,4vw,54px); row-gap:14px;">
+          <span style="font-size:13px; font-weight:500; letter-spacing:0.3em; color:rgba(244,245,246,0.28); text-transform:uppercase;">Aston Martin</span>
+          <span style="font-size:13px; font-weight:500; letter-spacing:0.3em; color:rgba(244,245,246,0.28); text-transform:uppercase;">McLaren</span>
+          <span style="font-size:13px; font-weight:500; letter-spacing:0.3em; color:rgba(244,245,246,0.28); text-transform:uppercase;">Porsche</span>
+          <span style="font-size:13px; font-weight:500; letter-spacing:0.3em; color:rgba(244,245,246,0.28); text-transform:uppercase;">Ferrari</span>
+          <span style="font-size:13px; font-weight:500; letter-spacing:0.3em; color:rgba(244,245,246,0.28); text-transform:uppercase;">Mercedes-Benz</span>
+          <span style="font-size:13px; font-weight:500; letter-spacing:0.3em; color:rgba(244,245,246,0.28); text-transform:uppercase;">Range Rover</span>
+          <span style="font-size:13px; font-weight:500; letter-spacing:0.3em; color:rgba(244,245,246,0.28); text-transform:uppercase;">Lamborghini</span>
+          <span style="font-size:13px; font-weight:500; letter-spacing:0.3em; color:rgba(244,245,246,0.28); text-transform:uppercase;">Bentley</span>
+        </div>
+      </div>
+    </section>
+  </sc-if>
+
+  <!-- ============ FAQ / OBJECTIONS ============ -->
+  <section data-screen-label="FAQ" style="background:#0A0A0B; border-top:1px solid rgba(244,245,246,0.06); padding:clamp(88px,11vw,140px) clamp(20px,5vw,64px);">
+    <div style="max-width:820px; margin:0 auto;">
+      <div data-reveal style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+        <div style="display:flex; align-items:center; gap:14px;">
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+          <span style="font-size:11px; font-weight:600; letter-spacing:0.42em; color:#A7ABB2;">CONSIDERATIONS</span>
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+        </div>
+        <h2 style="margin:20px 0 0; font-size:clamp(26px,3.4vw,42px); font-weight:600; letter-spacing:0.08em; line-height:1.15; color:#F4F5F6; text-transform:uppercase;">Answered before you ask.</h2>
+      </div>
+      <div data-reveal data-reveal-delay="100" style="margin-top:clamp(44px,5vw,60px); border-top:1px solid rgba(244,245,246,0.09);">
+        <details class="dv-faq">
+          <summary>How does billing work?<svg class="dv-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary>
+          <div class="dv-faq-a"><p style="margin:0; font-size:15.5px; font-weight:300; line-height:1.8;">A single monthly retainer, billed to the calendar month. No per-service invoices, no parts markup, no surprise charges. Third-party costs such as dealer maintenance are passed through at cost with itemized approval.</p></div>
+        </details>
+        <details class="dv-faq">
+          <summary>What happens while I travel?<svg class="dv-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary>
+          <div class="dv-faq-a"><p style="margin:0; font-size:15.5px; font-weight:300; line-height:1.8;">Nothing changes — this is the point. The fleet is maintained in your absence: tenders active, maintenance current, every vehicle drive-ready the moment you return. You are informed only if a decision requires you.</p></div>
+        </details>
+        <details class="dv-faq">
+          <summary>How are my vehicles accessed when I am not present?<svg class="dv-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary>
+          <div class="dv-faq-a"><p style="margin:0; font-size:15.5px; font-weight:300; line-height:1.8;">Through a secure smart lockbox installed during onboarding. Every handoff is zero-contact and logged — access is time-stamped, credentialed, and limited to the assigned technician for the scheduled window.</p></div>
+        </details>
+        <details class="dv-faq">
+          <summary>Is my information kept private?<svg class="dv-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary>
+          <div class="dv-faq-a"><p style="margin:0; font-size:15.5px; font-weight:300; line-height:1.8;">Entirely. Client identities, addresses, and fleet details are held in strict confidence and never shared or referenced. Transport is unmarked and enclosed. Discretion is a condition of the work, not a courtesy.</p></div>
+        </details>
+        <details class="dv-faq">
+          <summary>Which vehicles qualify?<svg class="dv-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary>
+          <div class="dv-faq-a"><p style="margin:0; font-size:15.5px; font-weight:300; line-height:1.8;">Exotic, collector, and luxury vehicles of any marque — from a single daily-driven flagship to a multi-car collection. Portfolios beyond four vehicles are accommodated under a bespoke arrangement.</p></div>
+        </details>
+        <details class="dv-faq">
+          <summary>Can I adjust or pause my membership?<svg class="dv-faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary>
+          <div class="dv-faq-a"><p style="margin:0; font-size:15.5px; font-weight:300; line-height:1.8;">Yes. Tier and vehicle count adjust between months, and membership may be paused when a collection is stored or relocated. There is no multi-year commitment — reliability, not lock-in, is what retains our clients.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INTAKE FORM ============ -->
+  <section id="inquire" data-screen-label="Intake Form" style="background:#0A0A0B; border-top:1px solid rgba(244,245,246,0.06); padding:clamp(88px,11vw,150px) clamp(20px,5vw,64px); scroll-margin-top:72px;">
+    <div style="max-width:760px; margin:0 auto;">
+      <div data-reveal style="display:flex; flex-direction:column; align-items:center; text-align:center;">
+        <div style="display:flex; align-items:center; gap:14px;">
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+          <span style="font-size:11px; font-weight:600; letter-spacing:0.42em; color:#A7ABB2;">MEMBERSHIP</span>
+          <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+        </div>
+        <h2 style="margin:20px 0 0; font-size:clamp(26px,3.4vw,42px); font-weight:600; letter-spacing:0.08em; line-height:1.15; color:#F4F5F6; text-transform:uppercase;">Request membership consideration.</h2>
+        <p style="margin:22px 0 0; max-width:580px; font-size:16px; font-weight:300; line-height:1.75;">This is an application for review — not a booking. Submissions are evaluated against current service-zone capacity, and a membership director responds to each personally.</p>
+      </div>
+
+      <div data-reveal data-reveal-delay="60" style="margin-top:clamp(40px,5vw,56px); display:flex; flex-wrap:wrap; justify-content:center; gap:1px; background:rgba(244,245,246,0.09); border:1px solid rgba(244,245,246,0.09);">
+        <div style="flex:1 1 200px; min-width:180px; background:#0A0A0B; padding:26px clamp(20px,2.4vw,30px);">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.34em; color:#C8102E;">STEP 01</div>
+          <div style="margin-top:12px; font-size:14.5px; font-weight:500; letter-spacing:0.06em; color:#F4F5F6;">Submit your application</div>
+          <p style="margin:8px 0 0; font-size:13px; font-weight:300; line-height:1.65; color:#A7ABB2;">A brief snapshot of your fleet and interest. No obligation.</p>
+        </div>
+        <div style="flex:1 1 200px; min-width:180px; background:#0A0A0B; padding:26px clamp(20px,2.4vw,30px);">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.34em; color:#C8102E;">STEP 02</div>
+          <div style="margin-top:12px; font-size:14.5px; font-weight:500; letter-spacing:0.06em; color:#F4F5F6;">Private consultation</div>
+          <p style="margin:8px 0 0; font-size:13px; font-weight:300; line-height:1.65; color:#A7ABB2;">A membership director reviews capacity and confirms fit — within one business day.</p>
+        </div>
+        <div style="flex:1 1 200px; min-width:180px; background:#0A0A0B; padding:26px clamp(20px,2.4vw,30px);">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.34em; color:#C8102E;">STEP 03</div>
+          <div style="margin-top:12px; font-size:14.5px; font-weight:500; letter-spacing:0.06em; color:#F4F5F6;">Onboarding &amp; the Greenlight</div>
+          <p style="margin:8px 0 0; font-size:13px; font-weight:300; line-height:1.65; color:#A7ABB2;">Fleet audit, lockbox install, and your first weekly brief. You turn the key.</p>
+        </div>
+      </div>
+
+      <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+        <form onSubmit="{{ onSubmit }}" data-reveal data-reveal-delay="100" style="margin-top:clamp(44px,5vw,60px); display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:24px;">
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <label for="dv-name" style="font-size:10.5px; font-weight:600; letter-spacing:0.28em; color:#A7ABB2;">FULL NAME</label>
+            <input id="dv-name" name="name" type="text" required autocomplete="name" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:15px; font-weight:300; padding:16px 18px; border-radius:0; outline:none; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;">
+          </div>
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <label for="dv-phone" style="font-size:10.5px; font-weight:600; letter-spacing:0.28em; color:#A7ABB2;">PHONE</label>
+            <input id="dv-phone" name="phone" type="tel" required autocomplete="tel" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:15px; font-weight:300; padding:16px 18px; border-radius:0; outline:none; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;">
+          </div>
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <label for="dv-email" style="font-size:10.5px; font-weight:600; letter-spacing:0.28em; color:#A7ABB2;">EMAIL</label>
+            <input id="dv-email" name="email" type="email" required autocomplete="email" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:15px; font-weight:300; padding:16px 18px; border-radius:0; outline:none; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;">
+          </div>
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <label for="dv-zip" style="font-size:10.5px; font-weight:600; letter-spacing:0.28em; color:#A7ABB2;">PRIMARY ZIP CODE</label>
+            <input id="dv-zip" name="zip" type="text" required inputmode="numeric" autocomplete="postal-code" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:15px; font-weight:300; padding:16px 18px; border-radius:0; outline:none; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;">
+          </div>
+          <div style="grid-column:1 / -1; display:flex; flex-direction:column; gap:10px;">
+            <label for="dv-fleet" style="font-size:10.5px; font-weight:600; letter-spacing:0.28em; color:#A7ABB2;">VEHICLE PORTFOLIO SNAPSHOT — YEAR / MAKE / MODEL</label>
+            <textarea id="dv-fleet" name="fleet" rows="4" placeholder="2023 Porsche 911 GT3&#10;2021 Range Rover Autobiography" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:15px; font-weight:300; line-height:1.7; padding:16px 18px; border-radius:0; outline:none; resize:vertical; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;"></textarea>
+          </div>
+          <div style="grid-column:1 / -1; display:flex; flex-direction:column; gap:10px;">
+            <label for="dv-interest" style="font-size:10.5px; font-weight:600; letter-spacing:0.28em; color:#A7ABB2;">PRIMARY AREA OF INTEREST</label>
+            <div style="position:relative;">
+              <select id="dv-interest" name="interest" required default-value="" style="width:100%; background:#121316; border:1px solid rgba(244,245,246,0.12); color:#F4F5F6; font-family:'Montserrat',sans-serif; font-size:15px; font-weight:300; padding:16px 44px 16px 18px; border-radius:0; outline:none; appearance:none; -webkit-appearance:none; cursor:pointer; transition:border-color 0.2s ease;" style-focus="border-color:#C8102E;">
+                <option value="" disabled>Select one</option>
+                <option value="aesthetic">The Aesthetic Retainer</option>
+                <option value="executive">The Executive Suite</option>
+                <option value="elite">The Elite Collection</option>
+                <option value="consultation">Full Fleet Consultation</option>
+              </select>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#A7ABB2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="position:absolute; right:18px; top:50%; transform:translateY(-50%); pointer-events:none;"><path d="m6 9 6 6 6-6"></path></svg>
+            </div>
+          </div>
+          <button type="submit" style="grid-column:1 / -1; width:100%; background:#C8102E; color:#F4F5F6; border:none; cursor:pointer; font-family:'Montserrat',sans-serif; font-size:12px; font-weight:600; letter-spacing:0.32em; padding:20px; margin-top:8px; transition:background 0.25s ease, transform 0.25s ease;" style-hover="background:#D51431; transform:translateY(-2px);">SUBMIT FOR REVIEW</button>
+          <p style="grid-column:1 / -1; margin:4px 0 0; text-align:center; font-size:11.5px; font-weight:400; letter-spacing:0.05em; color:#6E737B;">Submissions are routed to info@divineautocaretx.com and held in strict confidence.</p>
+        </form>
+      </sc-if>
+
+      <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+        <div style="margin-top:clamp(44px,5vw,60px); border:1px solid rgba(200,16,46,0.55); background:#0E0F12; padding:clamp(48px,6vw,72px) clamp(28px,4vw,56px); display:flex; flex-direction:column; align-items:center; gap:18px; text-align:center;">
+          <span style="display:block; width:36px; height:1px; background:#C8102E;"></span>
+          <h3 style="margin:0; font-size:clamp(22px,2.6vw,30px); font-weight:600; letter-spacing:0.14em; color:#F4F5F6; text-transform:uppercase;">Received.</h3>
+          <p style="margin:0; max-width:440px; font-size:15.5px; font-weight:300; line-height:1.75;">A membership director will contact you within one business day.</p>
+        </div>
+      </sc-if>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer data-screen-label="Footer" style="background:#0A0A0B; border-top:1px solid rgba(244,245,246,0.07); padding:clamp(56px,7vw,80px) clamp(20px,5vw,64px) 120px;">
+    <div style="max-width:1180px; margin:0 auto;">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:44px;">
+        <div style="display:flex; flex-direction:column; gap:14px; min-width:220px;">
+          <span style="display:flex; align-items:center; gap:12px; color:#F4F5F6;">
+            <span style="display:block; width:2px; height:16px; background:#C8102E;"></span>
+            <span style="font-size:13.5px; font-weight:600; letter-spacing:0.34em;">DIVINE AUTOCARE</span>
+          </span>
+          <span style="font-size:13px; font-weight:300; letter-spacing:0.08em; color:#7A7F87;">Private automotive concierge · Houston, Texas</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <span style="font-size:10px; font-weight:600; letter-spacing:0.36em; color:#565B63;">CONTACT</span>
+          <a href="tel:+17135550164" style="font-size:14px; font-weight:300; letter-spacing:0.06em; color:#A7ABB2;" style-hover="color:#F4F5F6;">+1 (713) 555-0164</a>
+          <a href="mailto:info@divineautocaretx.com" style="font-size:14px; font-weight:300; letter-spacing:0.06em; color:#A7ABB2;" style-hover="color:#F4F5F6;">info@divineautocaretx.com</a>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:12px; max-width:320px;">
+          <span style="font-size:10px; font-weight:600; letter-spacing:0.36em; color:#565B63;">SERVICE AREA</span>
+          <span style="font-size:14px; font-weight:300; line-height:1.7; color:#A7ABB2;">River Oaks · Memorial · Tanglewood · West University · Piney Point Village · Hunters Creek · The Woodlands · Sugar Land · Greater Houston by application</span>
+        </div>
+      </div>
+      <div style="margin-top:56px; padding-top:28px; border-top:1px solid rgba(244,245,246,0.06); display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px;">
+        <span style="font-size:10px; font-weight:500; letter-spacing:0.26em; color:#565B63;">© 2026 DIVINE AUTOCARE · HOUSTON, TX</span>
+        <span style="font-size:10px; font-weight:500; letter-spacing:0.26em; color:#565B63;">INQUIRIES ARE HELD IN STRICT CONFIDENCE. DETAILS ARE NEVER SHARED.</span>
+      </div>
+    </div>
+  </footer>
+
+</main>
+
+<sc-if value="{{ stickyCta }}" hint-placeholder-val="{{ true }}">
+  <div class="dv-sticky" style="position:fixed; left:0; right:0; bottom:0; z-index:80; background:rgba(10,10,11,0.92); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-top:1px solid rgba(244,245,246,0.1); padding:10px clamp(16px,4vw,24px) calc(10px + env(safe-area-inset-bottom));">
+    <a href="#inquire" style="display:block; width:100%; text-align:center; background:#C8102E; color:#F4F5F6; font-size:11.5px; font-weight:600; letter-spacing:0.3em; padding:15px;" style-hover="background:#D51431; color:#F4F5F6;">REQUEST MEMBERSHIP</a>
+  </div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;showMarques&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sections&quot; },
+  &quot;stickyMobileCta&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Behavior&quot; },
+  &quot;motion&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Behavior&quot; }
+}">
+class Component extends DCLogic {
+  state = { menuOpen: false, submitted: false };
+
+  motionOn() {
+    const pref = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    return (this.props.motion ?? true) && !pref;
+  }
+
+  componentDidMount() {
+    // Scroll reveals
+    const els = Array.from(document.querySelectorAll('[data-reveal]'));
+    if (this.motionOn() && 'IntersectionObserver' in window) {
+      els.forEach((el) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(26px)';
+        el.style.transition = 'opacity 0.9s cubic-bezier(0.22,0.61,0.36,1), transform 0.9s cubic-bezier(0.22,0.61,0.36,1)';
+        el.style.transitionDelay = (el.dataset.revealDelay || '0') + 'ms';
+      });
+      this._io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) {
+            en.target.style.opacity = '1';
+            en.target.style.transform = 'translateY(0)';
+            this._io.unobserve(en.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      els.forEach((el) => this._io.observe(el));
+    }
+
+    // Subtle parallax on full-bleed backgrounds
+    const layers = Array.from(document.querySelectorAll('[data-parallax]'));
+    const tick = () => {
+      this._raf = 0;
+      if (!this.motionOn()) return;
+      const vh = window.innerHeight;
+      layers.forEach((el) => {
+        const host = el.parentElement.getBoundingClientRect();
+        const speed = parseFloat(el.dataset.parallax || '0.15');
+        const off = (host.top + host.height / 2 - vh / 2) * speed;
+        el.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0)';
+      });
+    };
+    this._onScroll = () => { if (!this._raf) this._raf = requestAnimationFrame(tick); };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+    window.addEventListener('resize', this._onScroll, { passive: true });
+    tick();
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this._onScroll);
+    window.removeEventListener('resize', this._onScroll);
+    if (this._io) this._io.disconnect();
+    if (this._raf) cancelAnimationFrame(this._raf);
+  }
+
+  renderVals() {
+    return {
+      menuOpen: this.state.menuOpen,
+      openMenu: () => this.setState({ menuOpen: true }),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      submitted: this.state.submitted,
+      notSubmitted: !this.state.submitted,
+      onSubmit: (e) => {
+        e.preventDefault();
+        this.setState({ submitted: true });
+        const target = document.getElementById('inquire');
+        if (target) {
+          const y = target.getBoundingClientRect().top + window.scrollY - 60;
+          window.scrollTo({ top: y, behavior: 'smooth' });
+        }
+      },
+      showMarques: this.props.showMarques ?? true,
+      stickyCta: this.props.stickyMobileCta ?? true,
+    };
+  }
+}
+</script>
+<script>
+(async () => {
+  if (!document.title || !document.title.trim()) document.title = "Divine AutoCare";
+  // Prepend so page-supplied @page / break rules (deck-stage's margin:0,
+  // author CSS) keep source-order precedence over the baseline.
+  const baseCss = document.createElement('style');
+  baseCss.textContent = "@media print {\n  figure, table { break-inside: avoid; }\n  *, *::before, *::after {\n    print-color-adjust: exact; -webkit-print-color-adjust: exact;\n    backdrop-filter: none !important; -webkit-backdrop-filter: none !important;\n    animation-delay: -99s !important; animation-duration: .001s !important;\n    animation-iteration-count: 1 !important; animation-fill-mode: both !important;\n    animation-play-state: running !important; transition-duration: 0s !important;\n  }\n}";
+  document.head.prepend(baseCss);
+  if (document.readyState === 'loading') {
+    await new Promise((r) => document.addEventListener('DOMContentLoaded', r, { once: true }));
+  }
+  let ds = document.querySelector('deck-stage');
+  // whenDefined never resolves when nothing registers the element, so only
+  // await it when a <deck-stage> tag exists (and race a timeout regardless).
+  if (ds && !customElements.get('deck-stage')) {
+    try {
+      await Promise.race([
+        customElements.whenDefined('deck-stage'),
+        new Promise((r) => setTimeout(r, 3000)),
+      ]);
+    } catch (e) {}
+    ds = document.querySelector('deck-stage');
+  }
+  // dc-runtime assigns window.DCLogic at init and mounts into #dc-root on
+  // DOMContentLoaded; settle on that subtree so React has rendered before
+  // print(). Non-DC pages fall through to weighing body.
+  const isDc = !ds && 'DCLogic' in window;
+  const settleRoot = ds || (isDc ? document.getElementById('dc-root') : null) || document.body;
+  if (settleRoot) {
+    // Weigh only content children — skip script/style/template so inline
+    // Babel/CSS doesn't register as stable "content" before the framework
+    // has mounted anything.
+    const MEDIA = 'img,svg,canvas,video,picture,iframe,embed,object';
+    const weigh = () => {
+      let text = 0, media = 0;
+      for (const c of settleRoot.children) {
+        const t = c.tagName;
+        if (t === 'SCRIPT' || t === 'STYLE' || t === 'TEMPLATE') continue;
+        text += (c.textContent || '').trim().length;
+        media += c.querySelectorAll(MEDIA).length + (c.matches(MEDIA) ? 1 : 0);
+      }
+      return text + media * 100;
+    };
+    // "Non-zero and stable" alone is not sufficient to mean rendered: generic
+    // body can carry a static shell while async main content is pending, and
+    // #dc-root can carry the root DC's static text while child refs are still
+    // .sc-placeholder boxes. Gate generic on readyState 'complete', and never
+    // accept stability while a dc-runtime placeholder is present.
+    const isGeneric = settleRoot === document.body;
+    const deadline = Date.now() + 15000;
+    let last = -1, stable = 0;
+    while (Date.now() < deadline) {
+      const n = weigh();
+      const ready =
+        (!isGeneric || document.readyState === 'complete') &&
+        !settleRoot.querySelector('.sc-placeholder');
+      if (n > 0 && n === last && ready) { if (++stable >= 2) break; } else { stable = 0; }
+      last = n;
+      await new Promise((r) => setTimeout(r, 250));
+    }
+  }
+  // Project support.js may predate runtime default-seeding; push via bridge.
+  if (isDc && window.__dcSetProps && window.__dcRootName) {
+    try {
+      const dpEl = document.querySelector('script[data-dc-script]');
+      const meta = JSON.parse((dpEl && dpEl.getAttribute('data-props')) || '{}');
+      const bag = {};
+      for (const k in meta)
+        if (k[0] !== '$' && meta[k] && meta[k].default !== undefined)
+          bag[k] = meta[k].default;
+      if (Object.keys(bag).length) {
+        window.__dcSetProps(window.__dcRootName(), bag);
+        await new Promise((r) => setTimeout(r, 50));
+      }
+    } catch (e) {}
+  }
+  // Reveal content gated on scroll or visibility before printing. Lazy <img>,
+  // IntersectionObserver fade-ins, and collapsed <details> don't render while
+  // off-screen, so a long page would print with them blank or closed. Open
+  // every <details>, force native-lazy images eager, and scroll the document
+  // through its full height to trip lazy-load + IO; then wait (bounded) for the
+  // newly-triggered images. Inert for deck-stage (slides aren't scroll-gated).
+  try {
+    for (const d of document.querySelectorAll('details')) d.open = true;
+    for (const img of document.querySelectorAll('img[loading="lazy"]'))
+      img.loading = 'eager';
+    const scroller = document.scrollingElement || document.documentElement;
+    const full = Math.max(scroller.scrollHeight, document.body.scrollHeight);
+    const step = window.innerHeight || 800;
+    for (let y = 0; y <= full; y += step) {
+      window.scrollTo(0, y);
+      await new Promise((r) => requestAnimationFrame(r));
+    }
+    window.scrollTo(0, 0);
+    await Promise.race([
+      Promise.all(
+        [...document.images].map((img) =>
+          img.complete
+            ? null
+            : new Promise((res) => {
+                img.addEventListener('load', res, { once: true });
+                img.addEventListener('error', res, { once: true });
+              })
+        )
+      ),
+      new Promise((r) => setTimeout(r, 4000)),
+    ]);
+  } catch (e) {}
+  try { await document.fonts.ready; } catch (e) {}
+  // Jump every animation to its end state so print() never captures a slide
+  // mid-entrance. Ordering matters: the 0s-transition style must be live
+  // BEFORE data-deck-active is set so attribute-keyed transitions don't
+  // start a (now-0s) run from the pre-active base.
+  const st = document.createElement('style');
+  st.textContent = '*,*::before,*::after{animation-delay:-99s !important;animation-duration:.001s !important;animation-iteration-count:1 !important;animation-fill-mode:both !important;animation-play-state:running !important;transition-duration:0s !important}';
+  document.head.appendChild(st);
+  for (const d of document.querySelectorAll('deck-stage')) {
+    for (const c of d.children) {
+      const t = c.tagName;
+      if (t === 'SCRIPT' || t === 'STYLE' || t === 'TEMPLATE') continue;
+      c.setAttribute('data-deck-active', '');
+    }
+  }
+  // Re-append deck-stage's @page last so no author @page can add a margin and
+  // spill each full-bleed slide onto two sheets. Backstop for old copies.
+  if (ds) {
+    let pg = document.getElementById('deck-stage-print-page');
+    if (!pg) {
+      pg = document.createElement('style');
+      pg.textContent = '@page{size:' + (+ds.getAttribute('width') || 1920) +
+        'px ' + (+ds.getAttribute('height') || 1080) + 'px;margin:0}';
+    }
+    document.body.appendChild(pg);
+  }
+  try {
+    const sweep = () => {
+      for (const a of document.getAnimations()) {
+        try { a.finish(); } catch (e) {
+          try { a.currentTime = (a.effect && a.effect.getComputedTiming().duration) || 0; a.pause(); } catch (e2) {}
+        }
+      }
+    };
+    sweep();
+    await new Promise((r) => requestAnimationFrame(r));
+    sweep();
+    await new Promise((r) => requestAnimationFrame(r));
+  } catch (e) {}
+  // A document that owns its print CSS (the doc-page starter injects the
+  // meta at runtime; hand-rolled print designs author it) gets no automatic
+  // page geometry and keeps its forced breaks: strip the injected default
+  // @page — write time cannot see a runtime-injected meta — skip the frame
+  // override below, and skip the fakepage-flattening further down. What
+  // still applies: the print baseline and break-hygiene defaults (no @page
+  // in either; low specificity, so the document's own print CSS wins) and
+  // the break-inside relaxation on >page elements (avoid on those cannot
+  // be honored whoever authored it).
+  var ownsPrint = !!document.querySelector('meta[name="omelette-owns-print" i]');
+  if (ownsPrint) {
+    var dst = document.querySelector('style[data-omelette-print-defaults]');
+    if (dst && dst.textContent) {
+      dst.textContent = dst.textContent.replace(/@page\b[^{}]*\{[^}]*\}/, '');
+    }
+  }
+  // Size the PDF page to the rendered design unless the file opted into
+  // standard paper via @page{size:letter|A4|…} or declared print ownership
+  // via the meta above. Decks own their own @page.
+  // Wrappers (body, …) lose padding+margin so the frame sits at (0,0); the
+  // frame itself loses only margin — its padding is INSIDE the measured
+  // rect and must stay, or content shifts and leaves a gap at bottom/right.
+  var __m = null;
+  try { __m = (() => {
+  var STAMP = true;
+  var docEl = document.documentElement;
+  var doc = { width: docEl.scrollWidth, height: docEl.scrollHeight };
+  // Name-presence check, case-insensitive — the same contract as the
+  // instant-PDF path's runtime check in deck-stage-export.ts. The name is
+  // a string literal here because that file interpolates this script into
+  // its print script, so importing a shared constant from it would be a
+  // cycle; measure.test.ts pins the literal so the two cannot drift apart
+  // silently.
+  var ownsPrint = !!document.querySelector('meta[name="omelette-owns-print" i]');
+
+  var ds = document.querySelector('deck-stage');
+  if (ds) {
+    var dw = Number(ds.getAttribute('width')) || 1920;
+    var dh = Number(ds.getAttribute('height')) || 1080;
+    var n = typeof ds.length === 'number' ? ds.length : ds.children.length;
+    var idx = typeof ds.index === 'number' ? ds.index : 0;
+    var frames = [];
+    for (var i = 0; i < n; i++) frames.push({ left: 0, top: 0, width: dw, height: dh });
+    return { kind: 'deck', source: 'declared', doc: doc, frames: frames,
+      authored: frames.map(function(){return{width:true,height:true}}),
+      deck: { width: dw, height: dh, slideCount: n, index: idx },
+      signals: { paperPage: false, pxPage: false, ownsPrint: ownsPrint } };
+  }
+
+  // Declared kind: a doc-page tag names the kind outright, so no signal
+  // heuristics run (like the deck branch above, signals report false —
+  // they describe inferred classifications only). The tag alone is not
+  // trusted: the element must have upgraded (shadowRoot present), so a
+  // leftover tag whose script was deleted falls through to the heuristics
+  // that handle plain markup.
+  var stageSx = window.scrollX || 0, stageSy = window.scrollY || 0;
+  var dp = document.querySelector('doc-page');
+  if (dp && dp.shadowRoot) {
+    // Crop to the sheet, not the host — the desk around it is screen-only
+    // chrome that must not land in PNG exports.
+    var sheet = dp.shadowRoot.querySelector('.sheet');
+    var sr = (sheet || dp).getBoundingClientRect();
+    return { kind: 'paper-doc', source: 'declared', doc: doc,
+      frames: [{ left: sr.left + stageSx, top: sr.top + stageSy,
+        width: sr.width, height: sr.height }],
+      authored: [{ width: false, height: false }],
+      signals: { paperPage: false, pxPage: false, ownsPrint: ownsPrint } };
+  }
+  var paperPage = false, pxPage = false;
+  var eachRule = function (fn) {
+    for (var s = 0; s < document.styleSheets.length; s++) {
+      var rs; try { rs = document.styleSheets[s].cssRules; } catch (e) { continue; }
+      for (var r = 0; r < rs.length; r++) {
+        fn(rs[r]);
+        if (rs[r].cssRules) for (var n = 0; n < rs[r].cssRules.length; n++) fn(rs[r].cssRules[n]);
+      }
+    }
+  };
+  eachRule(function (r) {
+    if (r.type !== 6) return;
+    var m = /\bsize\s*:\s*([^;}]+)/i.exec(r.cssText || '');
+    if (!m) return;
+    if (/\b(letter|a[3-5]|legal|ledger)\b/i.test(m[1])) paperPage = true;
+    if (/\d+(?:\.\d+)?px\b/i.test(m[1])) pxPage = true;
+  });
+  var signals = { paperPage: paperPage, pxPage: pxPage, ownsPrint: ownsPrint };
+
+  var pxVal = function (v) {
+    var m = /^(\d+(?:\.\d+)?)px$/.exec(v || ''); return m ? +m[1] : 0;
+  };
+  var authoredPx = function (el, prop) {
+    if (pxVal(el.style[prop])) return true;
+    var attr = el.getAttribute(prop);
+    if (attr && /^\d+$/.test(attr)) return true;
+    var hit = false;
+    eachRule(function (r) {
+      if (hit || r.type !== 1 || !r.style) return;
+      try { if (el.matches(r.selectorText) && pxVal(r.style[prop])) hit = true; } catch (e) {}
+    });
+    return hit;
+  };
+
+  var el = document.body, rootPxW = false;
+  for (;;) {
+    var kids = [];
+    for (var c = 0; c < el.children.length; c++) {
+      var t = el.children[c].tagName;
+      if (t !== 'SCRIPT' && t !== 'STYLE' && t !== 'TEMPLATE') kids.push(el.children[c]);
+    }
+    if (kids.length !== 1 || !(kids[0] instanceof HTMLElement)) break;
+    if (STAMP) el.setAttribute('data-om-frame-wrap', '');
+    el = kids[0];
+    rootPxW = authoredPx(el, 'width');
+    if (rootPxW) break;
+  }
+  if (!rootPxW) rootPxW = authoredPx(el, 'width');
+
+  // @page{size:letter} alone is a flowing doc; with a px-width root it's a
+  // fixed sheet pretending to be paper — fall through and size to render.
+  if (paperPage && !rootPxW) {
+    return { kind: 'paper-doc', source: 'inferred', doc: doc, signals: signals,
+      frames: [{ left: 0, top: 0, width: doc.width, height: doc.height }],
+      authored: [{ width: false, height: false }] };
+  }
+
+  var sx = window.scrollX || 0, sy = window.scrollY || 0;
+  var rectOf = function (e) {
+    var r = e.getBoundingClientRect();
+    var oy; try { oy = getComputedStyle(e).overflowY; } catch (err) {}
+    var h = oy === 'visible' ? Math.max(r.height, e.scrollHeight || 0) : r.height;
+    return { left: r.left + sx, top: r.top + sy, width: r.width, height: h };
+  };
+
+  // Multi-frame: off unless the page opts in via data-om-multi-frame on the
+  // stop element — the explicit opt-in is what guards against card grids
+  // and pricing tables that match the geometry but aren't separate
+  // canvases. Two ways to name the frames, explicit first:
+  // 1. Descendants marked data-om-frame-export (the social-frames starter
+  //    marks each asset frame; shells/panels around them are presentation,
+  //    so nesting is expected). Document order.
+  // 2. Fallback, no marked descendants: direct children with an authored px
+  //    width AND height (the original geometry heuristic).
+  // Frames may be different sizes (a gallery mixes 1080×1920 stories with
+  // 728×90 banners); data-om-frame-label rides along for export filenames.
+  if (el.hasAttribute('data-om-multi-frame')) {
+    var visOk = function (e) {
+      var cs; try { cs = getComputedStyle(e); } catch (err) { return false; }
+      return cs.display !== 'none' && cs.visibility !== 'hidden' && cs.position !== 'fixed';
+    };
+    // A frame's crop is its VISUAL box — never the scrollHeight-inflated
+    // rect that rectOf computes for page roots. Shadow-DOM hover controls
+    // (image-slot's Replace bar parks 29px below its host) and similar
+    // escaping UI contribute scrollable overflow to the frame, and the
+    // inflated height both squashes the nominal-size resize and drags
+    // content below the frame into the crop. Zoom-independent; bit every
+    // slot-bearing frame.
+    var frameRectOf = function (e) {
+      var r = e.getBoundingClientRect();
+      return { left: r.left + sx, top: r.top + sy, width: r.width, height: r.height };
+    };
+    var pushCand = function (list, e) {
+      if (!visOk(e)) return;
+      var rc = frameRectOf(e);
+      if (rc.width < 2 || rc.height < 2) return;
+      var lbl = e.getAttribute('data-om-frame-label');
+      if (lbl) rc.label = lbl;
+      list.push(rc);
+    };
+    var cands = [];
+    var marked = el.querySelectorAll('[data-om-frame-export]');
+    if (marked.length) {
+      for (var mk = 0; mk < marked.length; mk++) pushCand(cands, marked[mk]);
+    } else {
+      for (var k = 0; k < el.children.length; k++) {
+        var ch = el.children[k];
+        if (!authoredPx(ch, 'width') || !authoredPx(ch, 'height')) continue;
+        pushCand(cands, ch);
+      }
+    }
+    if (cands.length >= 2) {
+      return { kind: 'multi-frame', source: 'inferred', doc: doc, signals: signals,
+        frames: cands, authored: cands.map(function(){return{width:true,height:true}}) };
+    }
+  }
+
+  if (STAMP) el.setAttribute('data-om-frame', '');
+  return { kind: 'single-canvas', source: 'inferred', doc: doc, signals: signals,
+    frames: [rectOf(el)],
+    authored: [{ width: rootPxW, height: authoredPx(el, 'height') }] };
+})(); } catch (e) {}
+  var frame = null;
+  if (!ownsPrint && __m && __m.kind === 'single-canvas') {
+    var f = __m.frames && __m.frames[0];
+    if (f && f.width >= 200 && f.height >= 200) {
+      frame = f;
+      var fst = document.createElement('style');
+      fst.textContent = '@media print{@page{size:' + Math.ceil(f.width) + 'px ' +
+        Math.ceil(f.height) + 'px;margin:0}' +
+        'html,body,[data-om-frame-wrap]{padding:0!important;margin:0!important;background:none!important}' +
+        '[data-om-frame]{margin:0!important}}';
+      document.body.appendChild(fst);
+    }
+  }
+  // Relax break-inside on oversized elements. An element taller than a
+  // printable page can't honor break-inside: avoid — browsers either overflow
+  // it or push it whole to the next page, leaving a blank gap, then break it
+  // anyway at an arbitrary point. After the final layout (content revealed,
+  // animations jumped), find elements taller than a page that still compute
+  // break-inside: avoid and reset them to auto, so the browser breaks them at
+  // their children's boundaries instead (children keep their own avoid). PAGE_PX
+  // is a conservative portrait estimate at 96 CSS px/in — Letter/A4 usable
+  // height minus our 0.5in margins — so only clearly-oversized elements are
+  // touched and under-page elements still stay whole. Skipped for decks (slides
+  // are sized to the page) and for fixed-size canvases (frame set, or an author
+  // px-based @page) — runs as before for flowing docs on letter/A4.
+  try {
+    if (!ds && !frame && !(__m && __m.signals && __m.signals.pxPage)) {
+      const PAGE_PX = 1024;
+      // Our print defaults add a real @page margin only when the source has
+      // no @page of its own; computed style can't tell us (it reports screen
+      // media), so read the injected rule directly.
+      const defaults = document.querySelector('style[data-omelette-print-defaults]');
+      const pageInset = /@page\s*\{[^}]*margin/.test(defaults ? defaults.textContent || '' : '');
+      const SEL = 'section,article,figure,table,pre,blockquote,[class~="card" i],[class~="page" i],[class~="sheet" i]';
+      for (const el of document.body.querySelectorAll(SEL)) {
+        if (el instanceof HTMLElement && el.offsetHeight > PAGE_PX) {
+          el.setAttribute('data-om-oversized', '');
+          // Fake-paged docs simulate sheets with over-tall break-after:page
+          // boxes; honoring the break spills half-blank pages and ends a
+          // colored box mid-sheet. Flow them, and (only when we own the page
+          // inset) drop the redundant padding/background via the rule below.
+          const cs = getComputedStyle(el);
+          // An owns-print doc's forced breaks are intentional sheet
+          // boundaries, never fake-paged simulation — don't strip them.
+          // The break-inside relaxation above still applies: avoid on a
+          // >page element is impossible to honor whoever authored it.
+          if (
+            !ownsPrint &&
+            (cs.breakAfter === 'page' || cs.pageBreakAfter === 'always')
+          ) {
+            el.setAttribute('data-om-fakepage', '');
+          }
+        }
+      }
+      const ost = document.createElement('style');
+      ost.textContent = '@media print{' +
+        '[data-om-oversized]{break-inside:auto !important;page-break-inside:auto !important}' +
+        '[data-om-fakepage]{break-after:auto !important;page-break-after:auto !important}' +
+        (pageInset ? '[data-om-fakepage]{padding:0 !important;background:none !important}' : '') +
+        '}';
+      document.head.appendChild(ost);
+    }
+  } catch (e) {}
+  // macOS Preview renders Skia-PDF Luminosity soft-masks as opaque grey boxes;
+  // swap the CSS that triggers them for Preview-safe forms.
+  try {
+    for (const el of document.body.querySelectorAll('*')) {
+      const cs = getComputedStyle(el);
+
+      if (cs.boxShadow !== 'none' && cs.filter === 'none') {
+        const outs = [], kept = [];
+        for (const s of cs.boxShadow.split(/,(?![^(]*[)])/)) {
+          const t = s.trim();
+          const m = t.match(/^(rgba?[(][^)]+[)]) (-?[0-9.]+px) (-?[0-9.]+px) ([0-9.]+px) -?[0-9.]+px$/);
+          if (m && parseFloat(m[4]) > 0) outs.push('drop-shadow(' + m[2] + ' ' + m[3] + ' ' + m[4] + ' ' + m[1] + ')');
+          else kept.push(t);
+        }
+        if (outs.length) {
+          el.style.setProperty('filter', outs.join(' '), 'important');
+          el.style.setProperty('box-shadow', kept.join(', ') || 'none', 'important');
+        }
+      }
+
+      const mask = cs.maskImage && cs.maskImage !== 'none' ? cs.maskImage : cs.webkitMaskImage;
+      if (mask && mask !== 'none' && cs.filter === 'none') el.style.setProperty('filter', 'opacity(1)', 'important');
+    }
+  } catch (e) {}
+  setTimeout(() => { try { window.print(); } catch (e) {} }, 200);
+})();
+</script>
+</body>
+</html>

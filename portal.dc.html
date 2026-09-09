@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Member Portal | Divine AutoCare</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Member portal for Divine AutoCare Maintenance Route clients.">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: #0A0A0B; color: #A7ABB2; font-family: 'Montserrat', 'Helvetica Neue', sans-serif; -webkit-font-smoothing: antialiased; }
+    * { box-sizing: border-box; }
+    a { color: #F4F5F6; } a:hover { color: #C8102E; }
+    ::selection { background: rgba(200,16,46,0.35); color: #F4F5F6; }
+    :focus-visible { outline: 2px solid #C8102E; outline-offset: 2px; }
+  </style>
+</helmet>
+
+<dc-import name="SiteNav" active="" hint-size="100%,68px"></dc-import>
+
+<main style="min-height:70svh; display:flex; align-items:center; padding:150px clamp(20px,5vw,64px) 80px;">
+  <div style="max-width:640px; margin:0 auto; text-align:center; display:flex; flex-direction:column; align-items:center;">
+    <div style="display:flex; align-items:center; gap:14px;">
+      <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+      <span style="font-size:10.5px; font-weight:600; letter-spacing:0.4em; color:#A7ABB2;">MAINTENANCE ROUTE CLIENTS</span>
+      <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+    </div>
+    <h1 style="margin:22px 0 0; font-size:clamp(30px,4.6vw,52px); font-weight:600; letter-spacing:0.06em; line-height:1.1; color:#F4F5F6; text-transform:uppercase;">Member portal.</h1>
+    <p style="margin:20px 0 0; max-width:48ch; font-size:15px; font-weight:300; line-height:1.8;">Portal access is provisioned when your coating goes on and your route begins — use the link from your welcome text to manage your standing schedule.</p>
+    <p style="margin:14px 0 0; max-width:48ch; font-size:15px; font-weight:300; line-height:1.8;">Can't find it, or need a schedule change today? Call <a href="tel:2817457621" style="color:#F4F5F6; text-decoration:underline; text-underline-offset:3px;">281-745-7621</a> and we'll handle it.</p>
+    <div style="display:flex; gap:16px; flex-wrap:wrap; justify-content:center; margin-top:30px;">
+      <a href="tel:2817457621" style="display:inline-block; background:#C8102E; color:#F4F5F6; font-size:11.5px; font-weight:600; letter-spacing:0.26em; padding:17px 32px; text-decoration:none; transition:background 0.25s ease;" style-hover="background:#D51431; color:#F4F5F6;">CALL 281-745-7621</a>
+      <a href="services-coating-maintenance.dc.html" style="display:inline-block; border:1px solid rgba(244,245,246,0.28); color:#F4F5F6; font-size:11.5px; font-weight:600; letter-spacing:0.22em; padding:16px 28px; text-decoration:none; transition:border-color 0.25s ease;" style-hover="border-color:#C8102E; color:#F4F5F6;">NOT ON THE ROUTE YET?</a>
+    </div>
+  </div>
+</main>
+
+<dc-import name="SiteFooter" hint-size="100%,360px"></dc-import>
+</x-dc>
+</body>
+</html>
