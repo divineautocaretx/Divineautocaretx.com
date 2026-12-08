@@ -28,6 +28,11 @@
     :focus-visible { outline: 2px solid #C8102E; outline-offset: 2px; }
     @keyframes daHeroIn { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
     summary::-webkit-details-marker { display: none; }
+    .da-hero-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    @media (prefers-reduced-motion: reduce) { .da-hero-video { display:none; } }
+    .da-card-img { display:block; width:100%; aspect-ratio:3/2; object-fit:cover; margin-bottom:26px; }
+    .da-photo { display:block; width:100%; height:100%; aspect-ratio:3/2; object-fit:cover; }
+    .da-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:14px; }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoDetailing","name":"Divine AutoCare","url":"https://divineautocaretx.com","telephone":"+1-281-745-7621","address":{"@type":"PostalAddress","addressLocality":"Rosenberg","addressRegion":"TX","addressCountry":"US"},"areaServed":["Rosenberg TX","Richmond TX","Sugar Land TX","Fulshear TX","Katy TX","Missouri City TX","Houston TX"],"priceRange":"$55–$1,200"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to be home during the appointment?","acceptedAnswer":{"@type":"Answer","text":"For exterior-only services — including the Maintenance Route and VIP Wash & Go — no. We never need interior access or the keys. For Full Details, we only need access to the cabin at the start of the appointment."}},{"@type":"Question","name":"Do you need my water or power?","acceptedAnswer":{"@type":"Answer","text":"A standard outdoor spigot and outlet cover most appointments. If your location lacks either — an office garage, for example — tell us when you book and we plan the setup accordingly."}},{"@type":"Question","name":"How far do you travel?","acceptedAnswer":{"@type":"Answer","text":"We are based in Rosenberg and serve Greater Houston — 97 communities across Fort Bend and Harris County. See the full list on our Service Areas page."}},{"@type":"Question","name":"What happens if it rains?","acceptedAnswer":{"@type":"Answer","text":"We watch the forecast and contact you ahead of your window to reschedule to the next opening that fits your calendar."}},{"@type":"Question","name":"Why do prices say \"starting at\"?","acceptedAnswer":{"@type":"Answer","text":"Every vehicle is different. The listed price is the starting point for a standard vehicle in typical condition; final pricing is confirmed during the on-site inspection before work begins — never after."}},{"@type":"Question","name":"How does the coating warranty work?","acceptedAnswer":{"@type":"Answer","text":"The Lifetime ceramic coating carries an 8-year warranty and includes a complimentary 2-week follow-up inspection and wash. The 2-Year Entry coating is warrantied for its stated term."}}]}</script>
@@ -38,10 +43,11 @@
 <main>
   <!-- 1 · HERO -->
   <section data-screen-label="Hero" style="position:relative; min-height:92svh; display:flex; flex-direction:column; justify-content:center; overflow:hidden; padding:130px clamp(20px,5vw,64px) 80px;">
-    <div style="position:absolute; inset:0; background:#0A0A0B;">
-      <div style="position:absolute; inset:0; pointer-events:none; background:radial-gradient(110% 80% at 78% 6%, rgba(94,100,110,0.28), transparent 55%), radial-gradient(80% 55% at 12% 104%, rgba(200,16,46,0.12), transparent 60%), linear-gradient(180deg, rgba(10,10,11,0.9) 0%, rgba(10,10,11,0.55) 42%, rgba(10,10,11,0.86) 82%, #0A0A0B 100%);"></div>
+    <div style="position:absolute; inset:0; background:#0A0A0B url('media/hero-aston.jpg') center/cover;">
+      <video class="da-hero-video" src="media/hero-aston.mp4" poster="media/hero-aston.jpg" autoPlay="autoplay" muted="muted" loop="loop" playsInline="playsinline" aria-hidden="true"></video>
+      <div style="position:absolute; inset:0; pointer-events:none; background:linear-gradient(90deg, rgba(10,10,11,0.62) 0%, rgba(10,10,11,0.32) 50%, rgba(10,10,11,0) 100%), linear-gradient(180deg, rgba(10,10,11,0.2) 0%, rgba(10,10,11,0) 70%, #0A0A0B 100%);"></div>
     </div>
-    <div style="position:relative; z-index:2; max-width:1180px; margin:0 auto; width:100%;">
+    <div style="position:relative; z-index:2; max-width:1180px; margin:0 auto; width:100%; color:#E4E6E9; text-shadow:0 1px 14px rgba(0,0,0,0.85);">
       <div style="display:flex; align-items:center; gap:14px; animation:daHeroIn 0.9s cubic-bezier(0.22,0.61,0.36,1) both;">
         <span style="display:block; width:34px; height:1px; background:#C8102E;"></span>
         <span style="font-size:10.5px; font-weight:600; letter-spacing:0.4em; color:#A7ABB2;">MOBILE DETAILING · ROSENBERG &amp; GREATER HOUSTON</span>
@@ -88,6 +94,7 @@
       </div>
       <div style="margin-top:36px; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:clamp(20px,2.5vw,28px); align-items:stretch;">
         <div style="display:flex; flex-direction:column; background:#121316; border:1px solid rgba(244,245,246,0.09); padding:clamp(30px,3.2vw,40px);">
+          <img class="da-card-img" src="media/card-wash.jpg" alt="White Ford Expedition cleaned in a driveway" loading="lazy">
           <span style="font-size:10px; font-weight:600; letter-spacing:0.36em; color:#7A7F87;">MOBILE DETAILING</span>
           <h3 style="margin:14px 0 0; font-size:19px; font-weight:600; letter-spacing:0.1em; color:#F4F5F6; text-transform:uppercase;">Premium Wash, Clay &amp; Seal</h3>
           <div style="margin-top:20px; display:flex; align-items:baseline; gap:10px;">
@@ -98,6 +105,7 @@
           <a href="services-exterior-detailing.dc.html" style="margin-top:auto; padding-top:26px; align-self:flex-start; font-size:11px; font-weight:600; letter-spacing:0.24em; color:#F4F5F6; text-decoration:none; border-bottom:1px solid rgba(244,245,246,0.25); padding-bottom:4px;" style-hover="color:#F4F5F6; border-bottom-color:#C8102E;">SEE THE WCS →</a>
         </div>
         <div style="display:flex; flex-direction:column; background:#121316; border:1px solid rgba(244,245,246,0.09); padding:clamp(30px,3.2vw,40px);">
+          <img class="da-card-img" src="media/card-detail.jpg" alt="Tan leather interior of a red Ferrari" loading="lazy">
           <span style="font-size:10px; font-weight:600; letter-spacing:0.36em; color:#7A7F87;">MOBILE DETAILING</span>
           <h3 style="margin:14px 0 0; font-size:19px; font-weight:600; letter-spacing:0.1em; color:#F4F5F6; text-transform:uppercase;">Signature Full Detail</h3>
           <div style="margin-top:20px; display:flex; align-items:baseline; gap:10px;">
@@ -107,6 +115,7 @@
           <a href="services-full-detail.dc.html" style="margin-top:auto; padding-top:26px; align-self:flex-start; font-size:11px; font-weight:600; letter-spacing:0.24em; color:#F4F5F6; text-decoration:none; border-bottom:1px solid rgba(244,245,246,0.25); padding-bottom:4px;" style-hover="color:#F4F5F6; border-bottom-color:#C8102E;">COMPARE PACKAGES →</a>
         </div>
         <div style="display:flex; flex-direction:column; background:#121316; border:1px solid rgba(200,16,46,0.55); padding:clamp(30px,3.2vw,40px);">
+          <img class="da-card-img" src="media/card-coating.jpg" alt="Ferrari badge on glossy red paint" loading="lazy">
           <span style="font-size:10px; font-weight:600; letter-spacing:0.36em; color:#7A7F87;">CERAMIC COATINGS</span>
           <h3 style="margin:14px 0 0; font-size:19px; font-weight:600; letter-spacing:0.1em; color:#F4F5F6; text-transform:uppercase;">Ceramic Coating Systems</h3>
           <div style="margin-top:20px; display:flex; align-items:baseline; gap:10px;">
@@ -144,6 +153,11 @@
           <p style="margin:14px 0 0; font-size:14px; font-weight:300; line-height:1.7;">Total decontamination and extended protection — adds full synthetic clay decontamination, locked in with an 8-month premium sealant.</p>
         </div>
       </div>
+      <div class="da-grid" style="margin-top:28px;">
+        <img class="da-photo" src="media/wagon-body.jpg" alt="Grey Mercedes AMG wagon, full view" loading="lazy">
+        <img class="da-photo" src="media/wagon-interior.jpg" alt="Mercedes AMG wagon steering wheel and dashboard" loading="lazy">
+        <img class="da-photo" src="media/wagon-wheel.jpg" alt="Mercedes AMG wagon wheel and red brake caliper" loading="lazy">
+      </div>
       <a href="services-full-detail.dc.html" style="margin-top:28px; display:inline-block; font-size:11px; font-weight:600; letter-spacing:0.24em; color:#F4F5F6; text-decoration:none; border-bottom:1px solid rgba(244,245,246,0.25); padding-bottom:4px;" style-hover="color:#F4F5F6; border-bottom-color:#C8102E;">COMPARE THE TWO PACKAGES →</a>
     </div>
   </section>
@@ -166,7 +180,29 @@
         <a href="book.dc.html?intent=coating" style="margin-top:32px; display:inline-block; background:#C8102E; color:#F4F5F6; font-size:11.5px; font-weight:600; letter-spacing:0.26em; padding:17px 34px; text-decoration:none; transition:transform 0.25s ease, background 0.25s ease;" style-hover="background:#D51431; color:#F4F5F6; transform:translateY(-2px);">BOOK A COATING CONSULTATION</a>
       </div>
       <div style="position:relative; border:1px solid rgba(244,245,246,0.1);">
+        <img class="da-photo" src="media/coating-mclaren.jpg" alt="Two orange McLarens with deep gloss paint" loading="lazy">
         <div style="min-height:300px; display:flex; flex-direction:column; justify-content:center; gap:22px; padding:clamp(28px,5vw,60px); background:radial-gradient(ellipse at top right,rgba(200,16,46,0.18),transparent 70%),#121316;"><span style="font-size:11px; letter-spacing:0.26em; color:#A7ABB2;">CERAMIC PROTECTION</span><span style="font-size:clamp(32px,4vw,52px); font-weight:600; color:#F4F5F6; line-height:1.12;">Gloss.<br>Protection.<br>Easy maintenance.</span><a href="services-ceramic-coating.dc.html" style="font-size:12px; letter-spacing:0.12em; color:#F4F5F6;">EXPLORE COATING OPTIONS →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section data-screen-label="Gallery" style="border-top:1px solid rgba(244,245,246,0.06); padding:clamp(64px,8vw,104px) clamp(20px,5vw,64px);">
+    <div style="max-width:1180px; margin:0 auto;">
+      <div style="display:flex; align-items:center; gap:14px;">
+        <span style="display:block; width:28px; height:1px; background:#C8102E;"></span>
+        <span style="font-size:10.5px; font-weight:600; letter-spacing:0.4em; color:#A7ABB2;">RECENT WORK</span>
+      </div>
+      <div class="da-grid" style="margin-top:36px;">
+        <img class="da-photo" src="media/g-ferrari-mclaren.jpg" alt="Red Ferrari beside an orange McLaren" loading="lazy">
+        <img class="da-photo" src="media/g-ferrari.jpg" alt="Red Ferrari front view" loading="lazy">
+        <img class="da-photo" src="media/g-aston-green.jpg" alt="Green Aston Martin Vantage" loading="lazy">
+        <img class="da-photo" src="media/g-tahoe.jpg" alt="Silver Chevrolet Tahoe Z71" loading="lazy">
+        <img class="da-photo" src="media/g-corvette.jpg" alt="Red Corvette convertible" loading="lazy">
+        <img class="da-photo" src="media/g-gmc.jpg" alt="White GMC SUV at sunset" loading="lazy">
+        <img class="da-photo" src="media/g-vantage.jpg" alt="White Aston Martin at dusk" loading="lazy">
+        <img class="da-photo" src="media/g-blackwing.jpg" alt="White Cadillac Blackwing in motion" loading="lazy">
+        <img class="da-photo" src="media/g-amg-wheel.jpg" alt="Polished AMG wheel with red caliper" loading="lazy">
       </div>
     </div>
   </section>
@@ -182,6 +218,7 @@
         <h2 style="margin:22px 0 0; font-size:clamp(28px,3.6vw,44px); font-weight:600; letter-spacing:0.07em; line-height:1.1; color:#F4F5F6; text-transform:uppercase;">Asset protection on autopilot.</h2>
         <p style="margin:20px 0 0; max-width:52ch; font-size:15px; font-weight:300; line-height:1.75;">An exclusive exterior route reserved strictly for vehicles protected by a Divine AutoCare ceramic coating. No interior access, no keys — you don't even have to be home.</p>
         <span style="margin-top:22px; display:inline-block; border:1px solid rgba(200,16,46,0.6); color:#F4F5F6; font-size:9.5px; font-weight:600; letter-spacing:0.28em; padding:7px 14px;">COATED VEHICLES ONLY</span>
+        <img src="media/maintenance-corvette.jpg" alt="Red Corvette Z06 in a residential driveway" loading="lazy" style="display:block; width:100%; aspect-ratio:3/2; object-fit:cover; margin-top:28px;">
       </div>
       <div>
         <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; border-bottom:1px solid rgba(244,245,246,0.1); padding:14px 0;">

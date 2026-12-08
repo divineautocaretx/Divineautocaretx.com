@@ -18,6 +18,7 @@ await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 for (const file of files) await cp(resolve(root, file), resolve(output, file));
 await cp(resolve(root, 'vendor'), resolve(output, 'vendor'), { recursive: true });
+await cp(resolve(root, 'media'), resolve(output, 'media'), { recursive: true });
 await cp(resolve(root, 'Home.dc.html'), resolve(output, 'index.html'));
 
 // Fail the deployment if a page points at a missing local resource or component.
