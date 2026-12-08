@@ -25,7 +25,7 @@ await cp(resolve(root, 'Home.dc.html'), resolve(output, 'index.html'));
 for (const file of files.filter(file => file.endsWith('.html'))) {
   const html = await readFile(resolve(output, file), 'utf8');
   for (const [, value] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
-    if (/^(?:https?:|tel:|mailto:|#|data:)/.test(value) || value.includes('{{')) continue;
+    if (/^(?:https?:|tel:|sms:|mailto:|#|data:)/.test(value) || value.includes('{{')) continue;
     const path = value.split(/[?#]/)[0];
     await access(resolve(output, path === '/' ? 'index.html' : path.replace(/^\//, '')));
   }
