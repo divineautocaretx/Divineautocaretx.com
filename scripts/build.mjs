@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const output = resolve(root, 'dist');
 const pages = [
-  'Home', 'book', 'pricing', 'contact', 'reviews', 'review', 'portal',
+  'Home', 'book', 'fleet', 'pricing', 'contact', 'reviews', 'review', 'portal',
   'service-areas', 'area', 'services-exterior-detailing',
   'services-full-detail', 'services-ceramic-coating', 'services-coating-maintenance',
 ];
