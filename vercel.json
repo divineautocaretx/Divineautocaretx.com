@@ -11,6 +11,10 @@
       "destination": "/book.dc.html"
     },
     {
+      "source": "/fleet",
+      "destination": "/fleet.dc.html"
+    },
+    {
       "source": "/pricing",
       "destination": "/pricing.dc.html"
     },

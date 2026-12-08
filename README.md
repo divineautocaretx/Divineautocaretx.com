@@ -28,7 +28,8 @@ Edit `Home.dc.html` for the homepage; the build copies it to `dist/index.html`. 
 
 ## Current integrations
 
-- **Booking:** customers call **281-745-7621**. Service selection is informational; there is no online submission, appointment storage, payment, or confirmation workflow. The export's simulated success form was removed to prevent lost bookings.
+- **Booking:** online through Cal.com (https://cal.com/divineautocare); each request is approved by the owner. Phone booking (281-745-7621) also works.
+- **Fleet quotes:** walkthrough booking on Cal.com, or email to divineautocaretx@gmail.com.
 - **Member support:** phone support for schedule changes. No account login or scheduling provider is connected.
 - **Reviews:** Google and Yelp business-search links. Replace with verified direct business/review URLs when available.
 - **Images:** the export had empty editable photo widgets and no relevant automotive photographs. Production uses the supplied design's typography and dark backgrounds without editor controls.
