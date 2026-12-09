@@ -4,6 +4,7 @@
 <title>Mobile Car Detailing &amp; Ceramic Coating — Service Area | Divine AutoCare</title>
 <meta name="description" content="Detailing, ceramic coating &amp; maintenance delivered to your driveway. Licensed &amp; insured. Call 281-745-7621.">
 <meta charset="utf-8">
+<meta name="robots" content="noindex, follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
@@ -123,10 +124,10 @@
       <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
         <span style="font-size:10px; font-weight:600; letter-spacing:0.3em; color:#565B63;">NEARBY:</span>
         <sc-if value="{{ hasParent }}" hint-placeholder-val="{{ false }}">
-          <a href="area.dc.html?area={{ parentSlug }}" style="display:inline-block; border:1px solid rgba(200,16,46,0.5); color:#F4F5F6; font-size:11px; font-weight:500; letter-spacing:0.08em; padding:8px 14px; text-decoration:none;" style-hover="border-color:#C8102E; color:#F4F5F6;">{{ parentName }}</a>
+          <a href="{{ parentHref }}" style="display:inline-block; border:1px solid rgba(200,16,46,0.5); color:#F4F5F6; font-size:11px; font-weight:500; letter-spacing:0.08em; padding:8px 14px; text-decoration:none;" style-hover="border-color:#C8102E; color:#F4F5F6;">{{ parentName }}</a>
         </sc-if>
         <sc-for list="{{ nearby }}" as="nb" hint-placeholder-count="3">
-          <a href="area.dc.html?area={{ nb.slug }}" style="display:inline-block; border:1px solid rgba(244,245,246,0.16); color:#A7ABB2; font-size:11px; font-weight:500; letter-spacing:0.08em; padding:8px 14px; text-decoration:none;" style-hover="border-color:#C8102E; color:#F4F5F6;">{{ nb.label }}</a>
+          <a href="{{ nb.href }}" style="display:inline-block; border:1px solid rgba(244,245,246,0.16); color:#A7ABB2; font-size:11px; font-weight:500; letter-spacing:0.08em; padding:8px 14px; text-decoration:none;" style-hover="border-color:#C8102E; color:#F4F5F6;">{{ nb.label }}</a>
         </sc-for>
         <a href="service-areas.dc.html" style="display:inline-block; color:#7A7F87; font-size:11px; font-weight:600; letter-spacing:0.16em; padding:8px 4px; text-decoration:none;" style-hover="color:#F4F5F6;">ALL 97 AREAS →</a>
       </div>
@@ -157,8 +158,9 @@ class Component extends DCLogic {
     const area = mod.findArea(slug) || mod.findArea('rosenberg');
     const nearby = mod.neighbors(area.slug, 3);
     const parent = mod.parentCity(area);
-    this.setState({ area, nearby, parent });
+    this.setState({ area, nearby: nearby.map((n) => ({ ...n, href: mod.areaHref(n) })), parent: parent && { ...parent, href: mod.areaHref(mod.findArea(parent.slug)) } });
     const display = mod.displayName(area);
+    this.setState({ faqs: mod.areaFaqs(display) });
     const title = 'Mobile Car Detailing in ' + display + (area.city ? '' : ', TX') + ' | Divine AutoCare';
     this._title = title;
     document.title = title;
@@ -177,18 +179,9 @@ class Component extends DCLogic {
     faq.type = 'application/ld+json';
     faq.textContent = JSON.stringify({
       '@context': 'https://schema.org', '@type': 'FAQPage',
-      mainEntity: this.faqList(display).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      mainEntity: mod.areaFaqs(display).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
     });
     document.head.appendChild(faq);
-  }
-
-  faqList(display) {
-    return [
-      { q: 'Do you charge a travel fee to ' + display + '?', a: display + ' is inside our published Greater Houston coverage. Anything that affects your quote is confirmed when we schedule and during the on-site walkaround — never after the work.' },
-      { q: 'Do I need to be home?', a: 'For exterior-only services — including the Maintenance Route and VIP Wash & Go — no keys and no interior access are needed, so you don\'t have to be home. Full Details need cabin access at the start of the visit.' },
-      { q: 'What do you need on-site?', a: 'A standard outdoor spigot and outlet cover most driveways in ' + display + '. If your location lacks either, tell us when you book and we plan the setup accordingly.' },
-      { q: 'How soon can you get to ' + display + '?', a: 'We book weeknight evenings and Saturdays. Pick an open time online, or call 281-745-7621 about openings near ' + display + '.' },
-    ];
   }
 
   renderVals() {
@@ -203,10 +196,10 @@ class Component extends DCLogic {
       hasIntro: !!(a && a.intro),
       noIntro: !!(a && !a.intro),
       intro: a && a.intro ? a.intro : '',
-      faqs: a ? this.faqList(display) : [],
-      nearby: this.state.nearby.map((n) => ({ slug: n.slug, label: n.city ? n.name + ', ' + n.city : n.name })),
+      faqs: this.state.faqs || [],
+      nearby: this.state.nearby.map((n) => ({ href: n.href, label: n.city ? n.name + ', ' + n.city : n.name })),
       hasParent: !!this.state.parent,
-      parentSlug: this.state.parent ? this.state.parent.slug : '',
+      parentHref: this.state.parent ? this.state.parent.href : '',
       parentName: this.state.parent ? this.state.parent.name : '',
     };
   }

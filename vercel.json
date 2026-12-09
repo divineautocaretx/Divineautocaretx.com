@@ -64,6 +64,654 @@
       "source": "/Home.dc.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "rosenberg"
+        }
+      ],
+      "destination": "/detailing-rosenberg.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "rosenberg"
+        }
+      ],
+      "destination": "/detailing-rosenberg.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "richmond"
+        }
+      ],
+      "destination": "/detailing-richmond.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "richmond"
+        }
+      ],
+      "destination": "/detailing-richmond.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "long-meadow-farms-richmond"
+        }
+      ],
+      "destination": "/detailing-long-meadow-farms-richmond.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "long-meadow-farms-richmond"
+        }
+      ],
+      "destination": "/detailing-long-meadow-farms-richmond.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "sugar-land"
+        }
+      ],
+      "destination": "/detailing-sugar-land.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "sugar-land"
+        }
+      ],
+      "destination": "/detailing-sugar-land.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "riverstone-sugar-land"
+        }
+      ],
+      "destination": "/detailing-riverstone-sugar-land.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "riverstone-sugar-land"
+        }
+      ],
+      "destination": "/detailing-riverstone-sugar-land.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "sienna-plantation-missouri-city"
+        }
+      ],
+      "destination": "/detailing-sienna-plantation-missouri-city.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "sienna-plantation-missouri-city"
+        }
+      ],
+      "destination": "/detailing-sienna-plantation-missouri-city.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "missouri-city"
+        }
+      ],
+      "destination": "/detailing-missouri-city.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "missouri-city"
+        }
+      ],
+      "destination": "/detailing-missouri-city.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "stafford"
+        }
+      ],
+      "destination": "/detailing-stafford.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "stafford"
+        }
+      ],
+      "destination": "/detailing-stafford.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "fulshear"
+        }
+      ],
+      "destination": "/detailing-fulshear.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "fulshear"
+        }
+      ],
+      "destination": "/detailing-fulshear.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "cross-creek-ranch-fulshear"
+        }
+      ],
+      "destination": "/detailing-cross-creek-ranch-fulshear.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "cross-creek-ranch-fulshear"
+        }
+      ],
+      "destination": "/detailing-cross-creek-ranch-fulshear.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "rosharon"
+        }
+      ],
+      "destination": "/detailing-rosharon.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "rosharon"
+        }
+      ],
+      "destination": "/detailing-rosharon.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "fresno"
+        }
+      ],
+      "destination": "/detailing-fresno.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "fresno"
+        }
+      ],
+      "destination": "/detailing-fresno.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "river-oaks"
+        }
+      ],
+      "destination": "/detailing-river-oaks.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "river-oaks"
+        }
+      ],
+      "destination": "/detailing-river-oaks.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "bellaire"
+        }
+      ],
+      "destination": "/detailing-bellaire.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "bellaire"
+        }
+      ],
+      "destination": "/detailing-bellaire.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "west-university-place"
+        }
+      ],
+      "destination": "/detailing-west-university-place.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "west-university-place"
+        }
+      ],
+      "destination": "/detailing-west-university-place.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "tanglewood"
+        }
+      ],
+      "destination": "/detailing-tanglewood.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "tanglewood"
+        }
+      ],
+      "destination": "/detailing-tanglewood.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "galleria-uptown"
+        }
+      ],
+      "destination": "/detailing-galleria-uptown.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "galleria-uptown"
+        }
+      ],
+      "destination": "/detailing-galleria-uptown.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "the-heights"
+        }
+      ],
+      "destination": "/detailing-the-heights.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "the-heights"
+        }
+      ],
+      "destination": "/detailing-the-heights.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "memorial"
+        }
+      ],
+      "destination": "/detailing-memorial.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "memorial"
+        }
+      ],
+      "destination": "/detailing-memorial.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "bunker-hill-village"
+        }
+      ],
+      "destination": "/detailing-bunker-hill-village.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "bunker-hill-village"
+        }
+      ],
+      "destination": "/detailing-bunker-hill-village.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "hedwig-village"
+        }
+      ],
+      "destination": "/detailing-hedwig-village.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "hedwig-village"
+        }
+      ],
+      "destination": "/detailing-hedwig-village.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "hunters-creek-village"
+        }
+      ],
+      "destination": "/detailing-hunters-creek-village.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "hunters-creek-village"
+        }
+      ],
+      "destination": "/detailing-hunters-creek-village.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "piney-point-village"
+        }
+      ],
+      "destination": "/detailing-piney-point-village.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "piney-point-village"
+        }
+      ],
+      "destination": "/detailing-piney-point-village.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "energy-corridor"
+        }
+      ],
+      "destination": "/detailing-energy-corridor.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "energy-corridor"
+        }
+      ],
+      "destination": "/detailing-energy-corridor.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "sunnyside"
+        }
+      ],
+      "destination": "/detailing-sunnyside.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "sunnyside"
+        }
+      ],
+      "destination": "/detailing-sunnyside.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "south-park"
+        }
+      ],
+      "destination": "/detailing-south-park.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "south-park"
+        }
+      ],
+      "destination": "/detailing-south-park.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area.dc.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "alief"
+        }
+      ],
+      "destination": "/detailing-alief.dc.html",
+      "permanent": true
+    },
+    {
+      "source": "/area",
+      "has": [
+        {
+          "type": "query",
+          "key": "area",
+          "value": "alief"
+        }
+      ],
+      "destination": "/detailing-alief.dc.html",
+      "permanent": true
     }
   ],
   "headers": [

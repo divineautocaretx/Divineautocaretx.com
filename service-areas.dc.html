@@ -4,6 +4,7 @@
 <title>Service Areas — 97 Greater Houston Communities | Divine AutoCare</title>
 <meta name="description" content="Divine AutoCare serves 97 communities across 11 Greater Houston regions from our Rosenberg base — mobile detailing and ceramic coating at your driveway. Call 281-745-7621.">
 <meta charset="utf-8">
+<link rel="canonical" href="https://www.divineautocaretx.com/service-areas.dc.html">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
@@ -66,7 +67,7 @@
         <p style="margin:12px 0 0 36px; font-size:13px; font-weight:300; letter-spacing:0.03em; color:#6E737B;">{{ region.blurb }}</p>
         <div style="display:flex; flex-wrap:wrap; gap:9px; margin:20px 0 0 36px;">
           <sc-for list="{{ region.areas }}" as="area" hint-placeholder-count="6">
-            <a href="area.dc.html?area={{ area.slug }}" style="display:inline-block; border:1px solid rgba(244,245,246,0.16); color:#A7ABB2; font-size:11.5px; font-weight:400; letter-spacing:0.06em; padding:9px 15px; text-decoration:none; transition:border-color 0.2s ease, color 0.2s ease;" style-hover="border-color:#C8102E; color:#F4F5F6;">{{ area.label }}</a>
+            <a href="{{ area.href }}" style="display:inline-block; border:1px solid rgba(244,245,246,0.16); color:#A7ABB2; font-size:11.5px; font-weight:400; letter-spacing:0.06em; padding:9px 15px; text-decoration:none; transition:border-color 0.2s ease, color 0.2s ease;" style-hover="border-color:#C8102E; color:#F4F5F6;">{{ area.label }}</a>
           </sc-for>
         </div>
       </div>
@@ -99,7 +100,7 @@ class Component extends DCLogic {
     s.type = 'application/ld+json';
     s.textContent = JSON.stringify({
       '@context': 'https://schema.org', '@type': 'AutoDetailing', name: 'Divine AutoCare',
-      url: 'https://divineautocaretx.com/service-areas', telephone: '+1-281-745-7621',
+      url: 'https://www.divineautocaretx.com/service-areas', telephone: '+1-281-745-7621',
       address: { '@type': 'PostalAddress', addressLocality: 'Rosenberg', addressRegion: 'TX', addressCountry: 'US' },
       areaServed: names, priceRange: '$55–$1,200',
     });
@@ -110,7 +111,7 @@ class Component extends DCLogic {
     return {
       regionList: this.state.regions.map((r) => ({
         id: r.id, name: r.name, blurb: r.blurb, count: r.areas.length,
-        areas: r.areas.map((a) => ({ slug: a.slug, label: a.city ? a.name + ', ' + a.city : a.name })),
+        areas: r.areas.map((a) => ({ href: a.intro ? 'detailing-' + a.slug + '.dc.html' : 'area.dc.html?area=' + a.slug, label: a.city ? a.name + ', ' + a.city : a.name })),
       })),
     };
   }
